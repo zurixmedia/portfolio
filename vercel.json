@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "framework": null,
+  "rewrites": [
+    { "source": "/proxi", "destination": "/proxi.html" },
+    { "source": "/goodhealth", "destination": "/goodhealth.html" },
+    { "source": "/laureates-smile-care", "destination": "/laureates-smile-care.html" }
+  ]
+}
