@@ -43,4 +43,37 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // ── Hamburger mobile menu toggle ──────────────────────────────────────────
+  const toggle   = document.getElementById('navToggle');
+  const menu     = document.getElementById('mobileMenu');
+
+  if (toggle && menu) {
+    // Open / close on button click
+    toggle.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    });
+
+    // Close when any nav link is clicked
+    menu.querySelectorAll('.nav-link, .btn-nav-cta').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open navigation');
+      });
+    });
+
+    // Close when clicking outside the header
+    document.addEventListener('click', (e) => {
+      const header = document.getElementById('header');
+      if (header && !header.contains(e.target)) {
+        menu.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open navigation');
+      }
+    });
+  }
 });
+
