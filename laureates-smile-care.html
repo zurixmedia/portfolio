@@ -1,696 +1,1269 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laureate's Smile Care — Case Study | Bryan Agbai</title>
+    <meta
+      name="description"
+      content="Case study: Laureate's Smile Care — A responsive dental website designed and developed to make it easier for patients to request assistance. Features direct email request integration."
+    />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Laureate's Smile Care — Case Study | Bryan Agbai</title>
-  <meta name="description"
-    content="Case study: Laureate's Smile Care — A responsive dental website designed and developed to make it easier for patients to request assistance. Features direct email request integration.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
-    rel="stylesheet">
+    <!-- Portfolio design system (base) -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="public/images/favicon.jpg" />
+    <!-- Case study additions -->
+    <link rel="stylesheet" href="case-study.css" />
+  </head>
 
-  <!-- Portfolio design system (base) -->
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/jpeg" href="public/images/favicon.jpg">
-  <!-- Case study additions -->
-  <link rel="stylesheet" href="case-study.css">
-</head>
+  <body>
+    <!-- ==================== SHARED NAVBAR ==================== -->
+    <header class="site-header" id="header">
+      <div class="container nav-container">
+        <a href="index.html#hero" class="brand-logo">BRYAN AGBAI</a>
 
-<body>
+        <button
+          class="nav-hamburger"
+          id="navToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
 
-  <!-- ==================== SHARED NAVBAR ==================== -->
-  <header class="site-header" id="header">
-    <div class="container nav-container">
-      <a href="index.html#hero" class="brand-logo">BRYAN AGBAI</a>
+        <div class="mobile-menu" id="mobileMenu">
+          <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+              <li><a href="index.html#hero" class="nav-link">Home</a></li>
+              <li>
+                <a href="index.html#work" class="nav-link active">Work</a>
+              </li>
+              <li><a href="index.html#about" class="nav-link">About</a></li>
+              <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
 
-      <button class="nav-hamburger" id="navToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobileMenu">
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-      </button>
+          <div class="nav-action">
+            <a href="mailto:zurixmedia@gmail.com" class="btn btn-nav-cta">
+              <span>Let's Talk</span>
+              <svg
+                class="icon-arrow"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
 
-      <div class="mobile-menu" id="mobileMenu">
-        <nav class="main-nav" aria-label="Main Navigation">
-          <ul class="nav-list">
-            <li><a href="index.html#hero" class="nav-link">Home</a></li>
-            <li><a href="index.html#work" class="nav-link active">Work</a></li>
-            <li><a href="index.html#about" class="nav-link">About</a></li>
-            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
-          </ul>
-        </nav>
-
-        <div class="nav-action">
-          <a href="mailto:zurixmedia@gmail.com" class="btn btn-nav-cta">
-            <span>Let's Talk</span>
-            <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"
-              xmlns="http://www.w3.org/2000/svg">
-              <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <main>
+      <!-- ==================== HERO ==================== -->
+      <section class="cs-hero cs-hero-laureates">
+        <div class="container">
+          <!-- Back link -->
+          <a href="index.html#work" class="cs-back-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path
+                d="M12.6667 8H3.33337M3.33337 8L7.33337 4M3.33337 8L7.33337 12"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
+            Back to all projects
           </a>
-        </div>
-      </div>
-    </div>
-  </header>
 
-  <main>
+          <div class="cs-hero-inner">
+            <!-- Left: text content -->
+            <div class="cs-hero-content">
+              <div class="cs-label">Case Study</div>
+              <h1 class="cs-project-name">Laureate's Smile Care</h1>
+              <p class="cs-tagline">
+                A responsive dental website designed and developed to make it
+                easier for patients to request assistance.
+              </p>
 
-    <!-- ==================== HERO ==================== -->
-    <section class="cs-hero cs-hero-laureates">
-      <div class="container">
+              <div class="cs-status-row">
+                <span class="cs-status-dot"></span>
+                <span class="cs-status-text">Live / Functional</span>
+              </div>
 
-        <!-- Back link -->
-        <a href="index.html#work" class="cs-back-link">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M12.6667 8H3.33337M3.33337 8L7.33337 4M3.33337 8L7.33337 12" stroke="currentColor"
-              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-          Back to all projects
-        </a>
-
-        <div class="cs-hero-inner">
-
-          <!-- Left: text content -->
-          <div class="cs-hero-content">
-            <div class="cs-label">Case Study</div>
-            <h1 class="cs-project-name">Laureate's Smile Care</h1>
-            <p class="cs-tagline">A responsive dental website designed and developed to make it easier for patients to request assistance.</p>
-
-            <div class="cs-status-row">
-              <span class="cs-status-dot"></span>
-              <span class="cs-status-text">Live / Functional</span>
+              <div class="cs-meta-tags">
+                <span class="cs-meta-tag">UI/UX Design</span>
+                <span class="cs-meta-tag">Frontend Development</span>
+                <span class="cs-meta-tag">HTML</span>
+                <span class="cs-meta-tag">CSS</span>
+                <span class="cs-meta-tag">JavaScript</span>
+                <span class="cs-meta-tag">Email Integration</span>
+              </div>
             </div>
 
-            <div class="cs-meta-tags">
-              <span class="cs-meta-tag">UI/UX Design</span>
-              <span class="cs-meta-tag">Frontend Development</span>
-              <span class="cs-meta-tag">HTML</span>
-              <span class="cs-meta-tag">CSS</span>
-              <span class="cs-meta-tag">JavaScript</span>
-              <span class="cs-meta-tag">Email Integration</span>
+            <!-- Right: hero image -->
+            <div class="cs-hero-media">
+              <img
+                src="public/images/projects/laureates-smile-care/laureates-hero.png"
+                alt="Laureate's Smile Care dental website interface preview"
+                class="cs-hero-img"
+              />
             </div>
           </div>
-
-          <!-- Right: hero image -->
-          <div class="cs-hero-media">
-            <img
-              src="public/images/projects/laureates-smile-care/laureates-hero.png"
-              alt="Laureate's Smile Care dental website interface preview"
-              class="cs-hero-img">
-          </div>
-
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ==================== GALLERY ==================== -->
-    <section class="cs-gallery">
-      <div class="container">
-        <div class="cs-gallery-grid">
+      <!-- ==================== GALLERY ==================== -->
+      <section class="cs-gallery">
+        <div class="container">
+          <div class="cs-gallery-grid">
+            <div class="cs-gallery-item">
+              <img
+                src="public/images/projects/laureates-smile-care/laureates-gallery-01.png"
+                alt="Laureate's Smile Care homepage overview showing clinic services and patient care overview"
+                class="cs-gallery-img"
+              />
+            </div>
 
-          <div class="cs-gallery-item">
-            <img
-              src="public/images/projects/laureates-smile-care/laureates-gallery-01.png"
-              alt="Laureate's Smile Care homepage overview showing clinic services and patient care overview"
-              class="cs-gallery-img">
+            <div class="cs-gallery-item">
+              <img
+                src="public/images/projects/laureates-smile-care/laureates-gallery-02.png"
+                alt="Laureate's Smile Care appointment request form and direct contact section"
+                class="cs-gallery-img"
+              />
+            </div>
           </div>
-
-          <div class="cs-gallery-item">
-            <img
-              src="public/images/projects/laureates-smile-care/laureates-gallery-02.png"
-              alt="Laureate's Smile Care appointment request form and direct contact section"
-              class="cs-gallery-img">
-          </div>
-
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ==================== TRIPTYCH: THE BRIEF / RESEARCH & PLANNING / DESIGN ==================== -->
-    <section class="cs-triptych">
-      <div class="container">
-        <div class="cs-triptych-grid">
+      <!-- ==================== TRIPTYCH: THE BRIEF / RESEARCH & PLANNING / DESIGN ==================== -->
+      <section class="cs-triptych">
+        <div class="container">
+          <div class="cs-triptych-grid">
+            <!-- The Brief -->
+            <div class="cs-info-card">
+              <div class="cs-card-accent"></div>
+              <div class="cs-card-header">
+                <div class="cs-card-icon">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </div>
+                <span class="cs-card-title">The Brief</span>
+              </div>
+              <div class="cs-card-body">
+                <p>
+                  The project was brought to me as a web development requirement
+                  for an established dental clinic practice.
+                </p>
+                <p>
+                  The goal was to create a modern, comforting online presence
+                  where patients can easily view available dental services and
+                  send direct appointment requests.
+                </p>
+              </div>
+              <div class="cs-card-footnote">
+                <span class="cs-footnote-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                  </svg>
+                </span>
+                Developed to serve as the clinic's primary patient-facing web
+                portal.
+              </div>
+            </div>
 
-          <!-- The Brief -->
-          <div class="cs-info-card">
-            <div class="cs-card-accent"></div>
-            <div class="cs-card-header">
-              <div class="cs-card-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <!-- Research & Planning -->
+            <div class="cs-info-card">
+              <div class="cs-card-accent"></div>
+              <div class="cs-card-header">
+                <div class="cs-card-icon">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+                <span class="cs-card-title">Research &amp; Planning</span>
+              </div>
+              <div class="cs-card-body">
+                <ul class="cs-role-list">
+                  <li>
+                    <span class="cs-role-check">
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </span>
+                    Mapped patient journey &amp; service hierarchy
+                  </li>
+                  <li>
+                    <span class="cs-role-check">
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </span>
+                    Organized clinic treatments &amp; information
+                  </li>
+                  <li>
+                    <span class="cs-role-check">
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </span>
+                    Planned direct email request workflow
+                  </li>
+                  <li>
+                    <span class="cs-role-check">
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </span>
+                    Designed mobile-first patient interaction
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Design -->
+            <div class="cs-info-card">
+              <div class="cs-card-accent"></div>
+              <div class="cs-card-header">
+                <div class="cs-card-icon">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                </div>
+                <span class="cs-card-title">Design</span>
+              </div>
+              <div class="cs-card-body">
+                <p>
+                  I crafted a reassuring visual direction using clean
+                  typography, comforting whitespace, and clear call-to-action
+                  buttons.
+                </p>
+                <p>
+                  The layout prioritizes ease of navigation so patients can
+                  quickly find clinic details, opening hours, and request forms.
+                </p>
+              </div>
+              <div class="cs-card-footnote">
+                <span class="cs-footnote-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="9 11 12 14 22 4"></polyline>
+                    <path
+                      d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"
+                    ></path>
+                  </svg>
+                </span>
+                Clean, reassuring UI built for patient comfort.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== HOW I APPROACHED IT (BUILD PROCESS) ==================== -->
+      <section class="cs-approach">
+        <div class="container">
+          <h2 class="cs-section-heading">How I Approached It</h2>
+
+          <!-- Reusing the process-pipeline component -->
+          <div class="process-pipeline">
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  ></path>
                   <polyline points="14 2 14 8 20 8"></polyline>
-                  <line x1="16" y1="13" x2="8" y2="13"></line>
-                  <line x1="16" y1="17" x2="8" y2="17"></line>
                 </svg>
               </div>
-              <span class="cs-card-title">The Brief</span>
+              <span class="step-number">01</span>
+              <h3 class="step-title">Requirements</h3>
+              <p class="step-desc">
+                I gathered clinic requirements and patient interaction goals.
+              </p>
             </div>
-            <div class="cs-card-body">
-              <p>The project was brought to me as a web development requirement for an established dental clinic practice.</p>
-              <p>The goal was to create a modern, comforting online presence where patients can easily view available dental services and send direct appointment requests.</p>
-            </div>
-            <div class="cs-card-footnote">
-              <span class="cs-footnote-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="12" y1="16" x2="12" y2="12"></line>
-                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                </svg>
-              </span>
-              Developed to serve as the clinic's primary patient-facing web portal.
-            </div>
-          </div>
 
-          <!-- Research & Planning -->
-          <div class="cs-info-card">
-            <div class="cs-card-accent"></div>
-            <div class="cs-card-header">
-              <div class="cs-card-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-              </div>
-              <span class="cs-card-title">Research &amp; Planning</span>
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
             </div>
-            <div class="cs-card-body">
-              <ul class="cs-role-list">
-                <li>
-                  <span class="cs-role-check">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
-                  </span>
-                  Mapped patient journey &amp; service hierarchy
-                </li>
-                <li>
-                  <span class="cs-role-check">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
-                  </span>
-                  Organized clinic treatments &amp; information
-                </li>
-                <li>
-                  <span class="cs-role-check">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
-                  </span>
-                  Planned direct email request workflow
-                </li>
-                <li>
-                  <span class="cs-role-check">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
-                  </span>
-                  Designed mobile-first patient interaction
-                </li>
-              </ul>
-            </div>
-          </div>
 
-          <!-- Design -->
-          <div class="cs-info-card">
-            <div class="cs-card-accent"></div>
-            <div class="cs-card-header">
-              <div class="cs-card-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
                   <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
                   <polyline points="2 17 12 22 22 17"></polyline>
-                  <polyline points="2 12 12 17 22 12"></polyline>
                 </svg>
               </div>
-              <span class="cs-card-title">Design</span>
+              <span class="step-number">02</span>
+              <h3 class="step-title">UI Design</h3>
+              <p class="step-desc">
+                I structured visual hierarchy, typography, and clinic service
+                sections.
+              </p>
             </div>
-            <div class="cs-card-body">
-              <p>I crafted a reassuring visual direction using clean typography, comforting whitespace, and clear call-to-action buttons.</p>
-              <p>The layout prioritizes ease of navigation so patients can quickly find clinic details, opening hours, and request forms.</p>
-            </div>
-            <div class="cs-card-footnote">
-              <span class="cs-footnote-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="9 11 12 14 22 4"></polyline>
-                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-                </svg>
-              </span>
-              Clean, reassuring UI built for patient comfort.
-            </div>
-          </div>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== HOW I APPROACHED IT (BUILD PROCESS) ==================== -->
-    <section class="cs-approach">
-      <div class="container">
-        <h2 class="cs-section-heading">How I Approached It</h2>
-
-        <!-- Reusing the process-pipeline component -->
-        <div class="process-pipeline">
-
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
             </div>
-            <span class="step-number">01</span>
-            <h3 class="step-title">Requirements</h3>
-            <p class="step-desc">I gathered clinic requirements and patient interaction goals.</p>
-          </div>
 
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-                <polyline points="2 17 12 22 22 17"></polyline>
-              </svg>
-            </div>
-            <span class="step-number">02</span>
-            <h3 class="step-title">UI Design</h3>
-            <p class="step-desc">I structured visual hierarchy, typography, and clinic service sections.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <span class="step-number">03</span>
-            <h3 class="step-title">Frontend Build</h3>
-            <p class="step-desc">I wrote semantic HTML, CSS, and JavaScript for a responsive layout.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-            </div>
-            <span class="step-number">04</span>
-            <h3 class="step-title">Email Integration</h3>
-            <p class="step-desc">I connected the patient request form directly to the dentist's inbox.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-            </div>
-            <span class="step-number">05</span>
-            <h3 class="step-title">Deployment</h3>
-            <p class="step-desc">I deployed the live website and verified form delivery.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== FEATURE HIGHLIGHT: MAKING THE REQUEST FORM FUNCTIONAL ==================== -->
-    <section class="cs-form-highlight" style="background-color: #FFFFFF; padding: 56px 0; border-top: 1px solid var(--bg-light-border); border-bottom: 1px solid var(--bg-light-border);">
-      <div class="container">
-        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-          <span style="color: var(--accent-blue); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; display: block; margin-bottom: 12px;">Functional Highlight</span>
-          <h2 style="font-size: 2.25rem; font-weight: 800; letter-spacing: -0.025em; color: var(--text-light-primary); margin-bottom: 16px;">Making the Request Form Functional</h2>
-          <p style="font-size: 1.0625rem; color: var(--text-light-secondary); line-height: 1.6; margin-bottom: 40px;">
-            A key milestone of the project was implementing a reliable, zero-overhead request system. When a patient fills out the assistance form, their information is immediately formatted and dispatched directly to the clinic's email inbox.
-          </p>
-
-          <!-- Workflow Visual Diagram -->
-          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: center; background-color: #F8FAFC; padding: 32px 24px; border-radius: var(--radius-xl); border: 1px solid #E2E8F0;">
-            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
-              <div style="width: 44px; height: 44px; border-radius: 50%; background-color: #EFF6FF; color: #2563EB; display: flex; align-items: center; justify-content: center; font-weight: 700;">1</div>
-              <span style="font-size: 0.875rem; font-weight: 700; color: #1E293B;">User Fills Form</span>
-              <span style="font-size: 0.75rem; color: #64748B;">Patient enters contact details &amp; note</span>
-            </div>
-            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
-              <div style="width: 44px; height: 44px; border-radius: 50%; background-color: #EFF6FF; color: #2563EB; display: flex; align-items: center; justify-content: center; font-weight: 700;">2</div>
-              <span style="font-size: 0.875rem; font-weight: 700; color: #1E293B;">Request Submitted</span>
-              <span style="font-size: 0.75rem; color: #64748B;">Client-side JS validates input</span>
-            </div>
-            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
-              <div style="width: 44px; height: 44px; border-radius: 50%; background-color: #EFF6FF; color: #2563EB; display: flex; align-items: center; justify-content: center; font-weight: 700;">3</div>
-              <span style="font-size: 0.875rem; font-weight: 700; color: #1E293B;">Email Delivery</span>
-              <span style="font-size: 0.75rem; color: #64748B;">Dispatched via email integration</span>
-            </div>
-            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
-              <div style="width: 44px; height: 44px; border-radius: 50%; background-color: #ECFDF5; color: #059669; display: flex; align-items: center; justify-content: center; font-weight: 700;">4</div>
-              <span style="font-size: 0.875rem; font-weight: 700; color: #1E293B;">Dentist Receives</span>
-              <span style="font-size: 0.75rem; color: #64748B;">Direct email in clinic inbox</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 4-COLUMN DETAIL ROW ==================== -->
-    <section class="cs-details">
-      <div class="container">
-        <div class="cs-details-grid">
-
-          <!-- What I Built -->
-          <div class="cs-detail-card">
-            <div class="cs-detail-header">
-              <div class="cs-detail-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                  <line x1="8" y1="21" x2="16" y2="21"></line>
-                  <line x1="12" y1="17" x2="12" y2="21"></line>
-                </svg>
-              </div>
-              <span class="cs-detail-title">What I Built</span>
-            </div>
-            <ul class="cs-built-list">
-              <li><span class="cs-bullet"></span>Patient-facing clinic website</li>
-              <li><span class="cs-bullet"></span>Interactive assistance request form</li>
-              <li><span class="cs-bullet"></span>Direct email delivery integration</li>
-              <li><span class="cs-bullet"></span>Dental service overview pages</li>
-              <li><span class="cs-bullet"></span>Mobile-responsive layout structure</li>
-              <li><span class="cs-bullet"></span>Clinic contact &amp; location info</li>
-            </ul>
-          </div>
-
-          <!-- Tech Stack -->
-          <div class="cs-detail-card">
-            <div class="cs-detail-header">
-              <div class="cs-detail-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
                   <polyline points="16 18 22 12 16 6"></polyline>
                   <polyline points="8 6 2 12 8 18"></polyline>
                 </svg>
               </div>
-              <span class="cs-detail-title">Tech Stack</span>
+              <span class="step-number">03</span>
+              <h3 class="step-title">Frontend Build</h3>
+              <p class="step-desc">
+                I wrote semantic HTML, CSS, and JavaScript for a responsive
+                layout.
+              </p>
             </div>
-            <div class="cs-tech-rows">
-              <div class="cs-tech-row">
-                <!-- HTML5 -->
-                <div class="cs-tech-badge">
-                  <div class="cs-tech-icon-wrap">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#E34F26">
-                      <path
-                        d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z" />
-                    </svg>
-                  </div>
-                  <span class="cs-tech-name">HTML5</span>
-                </div>
-                <!-- CSS3 -->
-                <div class="cs-tech-badge">
-                  <div class="cs-tech-icon-wrap">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#1572B6">
-                      <path
-                        d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z" />
-                    </svg>
-                  </div>
-                  <span class="cs-tech-name">CSS3</span>
-                </div>
-                <!-- JavaScript -->
-                <div class="cs-tech-badge">
-                  <div class="cs-tech-icon-wrap">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#F7DF1E">
-                      <path
-                        d="M3 3h18v18H3V3zm11.5 13.5c0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5v-6h-2v6c0 .3-.2.5-.5.5s-.5-.2-.5-.5v-6h-2v6zm-6.5-1.5c.5.9 1.4 1.5 2.5 1.5s2-.6 2-1.5c0-1-.8-1.4-2-1.8l-.5-.2c-1.5-.5-2.5-1.2-2.5-2.5 0-1.4 1.1-2.5 2.5-2.5s2.1.8 2.4 1.8l-1.8.8c-.1-.4-.4-.6-.6-.6s-.5.2-.5.5c0 .3.3.5 1 .8l.5.2c1.7.6 3 1.3 3 2.8 0 1.7-1.3 3-3 3-1.8 0-3.1-1.1-3.5-2.5l2-.8z" />
-                    </svg>
-                  </div>
-                  <span class="cs-tech-name">JavaScript</span>
-                </div>
-              </div>
-              <div class="cs-tech-row">
-                <!-- Email Integration -->
-                <div class="cs-tech-badge">
-                  <div class="cs-tech-icon-wrap">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
-                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                    </svg>
-                  </div>
-                  <span class="cs-tech-name">Email API</span>
-                </div>
-                <!-- GitHub -->
-                <div class="cs-tech-badge">
-                  <div class="cs-tech-icon-wrap">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#111827">
-                      <path fill-rule="evenodd" clip-rule="evenodd"
-                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                    </svg>
-                  </div>
-                  <span class="cs-tech-name">GitHub</span>
-                </div>
-              </div>
-            </div>
-          </div>
 
-          <!-- Key Challenges & Decisions -->
-          <div class="cs-detail-card">
-            <div class="cs-detail-header">
-              <div class="cs-detail-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                 </svg>
               </div>
-              <span class="cs-detail-title">Challenges &amp; Decisions</span>
+              <span class="step-number">04</span>
+              <h3 class="step-title">Email Integration</h3>
+              <p class="step-desc">
+                I connected the patient request form directly to the dentist's
+                inbox.
+              </p>
             </div>
-            <ul class="cs-challenges-list">
-              <li><span class="cs-bullet"></span>Designing a reassuring, calm visual aesthetic appropriate for a dental practice.</li>
-              <li><span class="cs-bullet"></span>Organizing clinic service information into clear, scannable content blocks.</li>
-              <li><span class="cs-bullet"></span>Implementing a zero-maintenance email delivery flow for patient requests without server overhead.</li>
-            </ul>
-          </div>
 
-          <!-- Current Result -->
-          <div class="cs-detail-card">
-            <div class="cs-detail-header">
-              <div class="cs-detail-icon">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polyline points="12 6 12 12 16 14"></polyline>
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
                 </svg>
               </div>
-              <span class="cs-detail-title">Current Result</span>
+              <span class="step-number">05</span>
+              <h3 class="step-title">Deployment</h3>
+              <p class="step-desc">
+                I deployed the live website and verified form delivery.
+              </p>
             </div>
-            <div class="cs-status-badge" style="background-color: #ECFDF5; color: #059669; border-color: #A7F3D0;">Live / Functional</div>
-            <p class="cs-status-desc">The website is live online with a fully working patient request system that delivers submitted inquiries directly to the dentist's email inbox.</p>
           </div>
-
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ==================== WHAT I LEARNED / WHAT'S NEXT ==================== -->
-    <section class="cs-reflection">
-      <div class="container">
-        <div class="cs-reflection-grid">
+      <!-- ==================== FEATURE HIGHLIGHT: MAKING THE REQUEST FORM FUNCTIONAL ==================== -->
+      <section
+        class="cs-form-highlight"
+        style="
+          background-color: #ffffff;
+          padding: 56px 0;
+          border-top: 1px solid var(--bg-light-border);
+          border-bottom: 1px solid var(--bg-light-border);
+        "
+      >
+        <div class="container">
+          <div style="max-width: 800px; margin: 0 auto; text-align: center">
+            <span
+              style="
+                color: var(--accent-blue);
+                font-size: 0.75rem;
+                font-weight: 800;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                display: block;
+                margin-bottom: 12px;
+              "
+              >Functional Highlight</span
+            >
+            <h2
+              style="
+                font-size: 2.25rem;
+                font-weight: 800;
+                letter-spacing: -0.025em;
+                color: var(--text-light-primary);
+                margin-bottom: 16px;
+              "
+            >
+              Making the Request Form Functional
+            </h2>
+            <p
+              style="
+                font-size: 1.0625rem;
+                color: var(--text-light-secondary);
+                line-height: 1.6;
+                margin-bottom: 40px;
+              "
+            >
+              A key milestone of the project was implementing a reliable,
+              zero-overhead request system. When a patient fills out the
+              assistance form, their information is immediately formatted and
+              dispatched directly to the clinic's email inbox.
+            </p>
 
-          <!-- What I Learned -->
-          <div class="cs-reflection-card">
-            <div class="cs-reflection-header">
-              <div class="cs-reflection-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
-                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
-                </svg>
+            <!-- Workflow Visual Diagram -->
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 16px;
+                align-items: center;
+                background-color: #f8fafc;
+                padding: 32px 24px;
+                border-radius: var(--radius-xl);
+                border: 1px solid #e2e8f0;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  gap: 8px;
+                "
+              >
+                <div
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    background-color: #eff6ff;
+                    color: #2563eb;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: 700;
+                  "
+                >
+                  1
+                </div>
+                <span
+                  style="font-size: 0.875rem; font-weight: 700; color: #1e293b"
+                  >User Fills Form</span
+                >
+                <span style="font-size: 0.75rem; color: #64748b"
+                  >Patient enters contact details &amp; note</span
+                >
               </div>
-              <span class="cs-reflection-title">What I Learned</span>
-            </div>
-            <p class="cs-reflection-body">Building Laureate's Smile Care highlighted how subtle design details — such as approachable typography and soft visual accents — build patient trust. Implementing direct email request delivery proved that simple, efficient solutions can solve real business problems without unnecessary complexity.</p>
-            <div class="cs-reflection-quote">
-              Effective web development doesn't require complex infrastructure when a streamlined email workflow delivers exact business results.
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  gap: 8px;
+                "
+              >
+                <div
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    background-color: #eff6ff;
+                    color: #2563eb;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: 700;
+                  "
+                >
+                  2
+                </div>
+                <span
+                  style="font-size: 0.875rem; font-weight: 700; color: #1e293b"
+                  >Request Submitted</span
+                >
+                <span style="font-size: 0.75rem; color: #64748b"
+                  >Client-side JS validates input</span
+                >
+              </div>
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  gap: 8px;
+                "
+              >
+                <div
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    background-color: #eff6ff;
+                    color: #2563eb;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: 700;
+                  "
+                >
+                  3
+                </div>
+                <span
+                  style="font-size: 0.875rem; font-weight: 700; color: #1e293b"
+                  >Email Delivery</span
+                >
+                <span style="font-size: 0.75rem; color: #64748b"
+                  >Dispatched via email integration</span
+                >
+              </div>
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  gap: 8px;
+                "
+              >
+                <div
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    background-color: #ecfdf5;
+                    color: #059669;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: 700;
+                  "
+                >
+                  4
+                </div>
+                <span
+                  style="font-size: 0.875rem; font-weight: 700; color: #1e293b"
+                  >Dentist Receives</span
+                >
+                <span style="font-size: 0.75rem; color: #64748b"
+                  >Direct email in clinic inbox</span
+                >
+              </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          <!-- What's Next -->
-          <div class="cs-reflection-card">
-            <div class="cs-reflection-header">
-              <div class="cs-reflection-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="2" y1="12" x2="22" y2="12"></line>
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                  </path>
-                </svg>
+      <!-- ==================== 4-COLUMN DETAIL ROW ==================== -->
+      <section class="cs-details">
+        <div class="container">
+          <div class="cs-details-grid">
+            <!-- What I Built -->
+            <div class="cs-detail-card">
+              <div class="cs-detail-header">
+                <div class="cs-detail-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="3"
+                      width="20"
+                      height="14"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </div>
+                <span class="cs-detail-title">What I Built</span>
               </div>
-              <span class="cs-reflection-title">What's Next</span>
+              <ul class="cs-built-list">
+                <li>
+                  <span class="cs-bullet"></span>Patient-facing clinic website
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Interactive assistance request
+                  form
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Direct email delivery
+                  integration
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Dental service overview pages
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Mobile-responsive layout
+                  structure
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Clinic contact &amp; location
+                  info
+                </li>
+              </ul>
             </div>
-            <ul class="cs-whats-next-list">
-              <li>
-                <span class="cs-next-arrow">
-                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
-                    <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- Tech Stack -->
+            <div class="cs-detail-card">
+              <div class="cs-detail-header">
+                <div class="cs-detail-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
                   </svg>
-                </span>
-                Integrate online calendar slot booking for real-time appointment reservation.
-              </li>
-              <li>
-                <span class="cs-next-arrow">
-                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
-                    <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </div>
+                <span class="cs-detail-title">Tech Stack</span>
+              </div>
+              <div class="cs-tech-rows">
+                <div class="cs-tech-row">
+                  <!-- HTML5 -->
+                  <div class="cs-tech-badge">
+                    <div class="cs-tech-icon-wrap">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="#E34F26"
+                      >
+                        <path
+                          d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="cs-tech-name">HTML5</span>
+                  </div>
+                  <!-- CSS3 -->
+                  <div class="cs-tech-badge">
+                    <div class="cs-tech-icon-wrap">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="#1572B6"
+                      >
+                        <path
+                          d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="cs-tech-name">CSS3</span>
+                  </div>
+                  <!-- JavaScript -->
+                  <div class="cs-tech-badge">
+                    <div class="cs-tech-icon-wrap">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="#F7DF1E"
+                      >
+                        <path
+                          d="M3 3h18v18H3V3zm11.5 13.5c0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5v-6h-2v6c0 .3-.2.5-.5.5s-.5-.2-.5-.5v-6h-2v6zm-6.5-1.5c.5.9 1.4 1.5 2.5 1.5s2-.6 2-1.5c0-1-.8-1.4-2-1.8l-.5-.2c-1.5-.5-2.5-1.2-2.5-2.5 0-1.4 1.1-2.5 2.5-2.5s2.1.8 2.4 1.8l-1.8.8c-.1-.4-.4-.6-.6-.6s-.5.2-.5.5c0 .3.3.5 1 .8l.5.2c1.7.6 3 1.3 3 2.8 0 1.7-1.3 3-3 3-1.8 0-3.1-1.1-3.5-2.5l2-.8z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="cs-tech-name">JavaScript</span>
+                  </div>
+                </div>
+                <div class="cs-tech-row">
+                  <!-- Email Integration -->
+                  <div class="cs-tech-badge">
+                    <div class="cs-tech-icon-wrap">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#2563EB"
+                        stroke-width="2"
+                      >
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path
+                          d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
+                        ></path>
+                      </svg>
+                    </div>
+                    <span class="cs-tech-name">Email API</span>
+                  </div>
+                  <!-- GitHub -->
+                  <div class="cs-tech-badge">
+                    <div class="cs-tech-icon-wrap">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="#111827"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                        />
+                      </svg>
+                    </div>
+                    <span class="cs-tech-name">GitHub</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Challenges & Decisions -->
+            <div class="cs-detail-card">
+              <div class="cs-detail-header">
+                <div class="cs-detail-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline
+                      points="22 12 18 12 15 21 9 3 6 12 2 12"
+                    ></polyline>
                   </svg>
-                </span>
-                Add patient feedback &amp; testimonial showcase section.
-              </li>
-              <li>
-                <span class="cs-next-arrow">
-                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
-                    <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </div>
+                <span class="cs-detail-title">Challenges &amp; Decisions</span>
+              </div>
+              <ul class="cs-challenges-list">
+                <li>
+                  <span class="cs-bullet"></span>Designing a reassuring, calm
+                  visual aesthetic appropriate for a dental practice.
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Organizing clinic service
+                  information into clear, scannable content blocks.
+                </li>
+                <li>
+                  <span class="cs-bullet"></span>Implementing a zero-maintenance
+                  email delivery flow for patient requests without server
+                  overhead.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Current Result -->
+            <div class="cs-detail-card">
+              <div class="cs-detail-header">
+                <div class="cs-detail-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
-                </span>
-                Expand emergency dental care guidance section.
-              </li>
-              <li>
-                <span class="cs-next-arrow">
-                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
-                    <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </div>
+                <span class="cs-detail-title">Current Result</span>
+              </div>
+              <div
+                class="cs-status-badge"
+                style="
+                  background-color: #ecfdf5;
+                  color: #059669;
+                  border-color: #a7f3d0;
+                "
+              >
+                Live / Functional
+              </div>
+              <p class="cs-status-desc">
+                The website is live online with a fully working patient request
+                system that delivers submitted inquiries directly to the
+                dentist's email inbox.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== WHAT I LEARNED / WHAT'S NEXT ==================== -->
+      <section class="cs-reflection">
+        <div class="container">
+          <div class="cs-reflection-grid">
+            <!-- What I Learned -->
+            <div class="cs-reflection-card">
+              <div class="cs-reflection-header">
+                <div class="cs-reflection-icon">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
                   </svg>
-                </span>
-                Ongoing SEO and site performance optimization.
-              </li>
-            </ul>
-            <div class="cs-project-action-links">
-              <a href="http://laureate-s-smile-care.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                <span>View Live Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </div>
+                <span class="cs-reflection-title">What I Learned</span>
+              </div>
+              <p class="cs-reflection-body">
+                Building Laureate's Smile Care highlighted how subtle design
+                details — such as approachable typography and soft visual
+                accents — build patient trust. Implementing direct email request
+                delivery proved that simple, efficient solutions can solve real
+                business problems without unnecessary complexity.
+              </p>
+              <div class="cs-reflection-quote">
+                Effective web development doesn't require complex infrastructure
+                when a streamlined email workflow delivers exact business
+                results.
+              </div>
+            </div>
+
+            <!-- What's Next -->
+            <div class="cs-reflection-card">
+              <div class="cs-reflection-header">
+                <div class="cs-reflection-icon">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path
+                      d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                    ></path>
+                  </svg>
+                </div>
+                <span class="cs-reflection-title">What's Next</span>
+              </div>
+              <ul class="cs-whats-next-list">
+                <li>
+                  <span class="cs-next-arrow">
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                      <path
+                        d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  Integrate online calendar slot booking for real-time
+                  appointment reservation.
+                </li>
+                <li>
+                  <span class="cs-next-arrow">
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                      <path
+                        d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  Add patient feedback &amp; testimonial showcase section.
+                </li>
+                <li>
+                  <span class="cs-next-arrow">
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                      <path
+                        d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  Expand emergency dental care guidance section.
+                </li>
+                <li>
+                  <span class="cs-next-arrow">
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                      <path
+                        d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  Ongoing SEO and site performance optimization.
+                </li>
+              </ul>
+              <div class="cs-project-action-links">
+                <a
+                  href="http://laureate-s-smile-care.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>View Live Project</span>
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/zurixmedia/Laureate-s-Smile-Care"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary-dark"
+                >
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                    />
+                  </svg>
+                  <span>View GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lime brush decoration -->
+        <div class="cs-lime-deco" aria-hidden="true">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <path
+              d="M10 65 Q30 10 70 20"
+              stroke="#C3DF22"
+              stroke-width="3"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M68 14 L72 22 L62 20"
+              stroke="#C3DF22"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              fill="none"
+            />
+          </svg>
+        </div>
+      </section>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer class="cs-footer-minimal" id="contact">
+        <div class="container">
+          <div class="cs-footer-minimal-inner">
+            <!-- Left: Brand + Meta Info -->
+            <div class="cs-footer-brand">
+              <a href="index.html#hero" class="cs-footer-brand-name"
+                >BRYAN AGBAI</a
+              >
+              <span class="cs-footer-brand-divider" aria-hidden="true"></span>
+              <div class="cs-footer-brand-info">
+                <span class="cs-footer-info-title"
+                  >Developer &amp; Product Builder</span
+                >
+                <span class="cs-footer-info-sub">Based in Nigeria</span>
+              </div>
+            </div>
+
+            <!-- Right: Social Pill Buttons -->
+            <div class="cs-footer-socials">
+              <a
+                href="https://x.com/bryanzurix"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cs-social-pill"
+                aria-label="X"
+              >
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
                 </svg>
+                <span>X</span>
               </a>
-              <a href="https://github.com/zurixmedia/Laureate-s-Smile-Care" target="_blank" rel="noopener noreferrer"
-                class="btn btn-secondary-dark">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                  <path fill-rule="evenodd" clip-rule="evenodd"
-                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+
+              <a
+                href="https://github.com/zurixmedia"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cs-social-pill"
+                aria-label="GitHub"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                  />
                 </svg>
-                <span>View GitHub</span>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="mailto:bryanzurixwhyte@gmail.com"
+                class="cs-social-pill"
+                aria-label="Email"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Email</span>
               </a>
             </div>
           </div>
-
         </div>
-      </div>
+      </footer>
+    </main>
 
-      <!-- Lime brush decoration -->
-      <div class="cs-lime-deco" aria-hidden="true">
-        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
-          <path d="M10 65 Q30 10 70 20" stroke="#C3DF22" stroke-width="3" stroke-linecap="round" fill="none" />
-          <path d="M68 14 L72 22 L62 20" stroke="#C3DF22" stroke-width="2.5" stroke-linecap="round"
-            stroke-linejoin="round" fill="none" />
-        </svg>
-      </div>
-    </section>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="cs-footer-minimal" id="contact">
-    <div class="container">
-      <div class="cs-footer-minimal-inner">
-
-        <!-- Left: Brand + Meta Info -->
-        <div class="cs-footer-brand">
-          <a href="index.html#hero" class="cs-footer-brand-name">BRYAN AGBAI</a>
-          <span class="cs-footer-brand-divider" aria-hidden="true"></span>
-          <div class="cs-footer-brand-info">
-            <span class="cs-footer-info-title">Developer &amp; Product Builder</span>
-            <span class="cs-footer-info-sub">Based in Nigeria</span>
-          </div>
-        </div>
-
-        <!-- Right: Social Pill Buttons -->
-        <div class="cs-footer-socials">
-          <a href="https://x.com/bryanzurix" target="_blank" rel="noopener noreferrer" class="cs-social-pill" aria-label="X">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-            </svg>
-            <span>X</span>
-          </a>
-
-          <a href="https://github.com/zurixmedia" target="_blank" rel="noopener noreferrer" class="cs-social-pill" aria-label="GitHub">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-            </svg>
-            <span>GitHub</span>
-          </a>
-
-          <a href="mailto:bryanzurixwhyte@gmail.com" class="cs-social-pill" aria-label="Email">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-            </svg>
-            <span>Email</span>
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </footer>
-
-  </main>
-
-  <script src="script.js"></script>
-
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
