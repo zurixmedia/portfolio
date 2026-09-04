@@ -1,897 +1,1424 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bryan Agbai — Developer &amp; Product Builder</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Bryan Agbai, a developer and product builder crafting digital products and solving real-world problems."
+    />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bryan Agbai — Developer &amp; Product Builder</title>
-  <meta name="description"
-    content="Personal portfolio of Bryan Agbai, a developer and product builder crafting digital products and solving real-world problems.">
+    <!-- Google Fonts: Plus Jakarta Sans & Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Google Fonts: Plus Jakarta Sans & Caveat -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
-    rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpeg" href="public/images/favicon.jpg" />
+  </head>
 
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/jpeg" href="public/images/favicon.jpg">
-</head>
+  <body>
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="site-header" id="header">
+      <div class="container nav-container">
+        <a href="#hero" class="brand-logo">BRYAN AGBAI</a>
 
-<body>
+        <!-- Hamburger toggle (mobile only) -->
+        <button
+          class="nav-hamburger"
+          id="navToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
 
-  <!-- ==================== HEADER / NAVBAR ==================== -->
-  <header class="site-header" id="header">
-    <div class="container nav-container">
-      <a href="#hero" class="brand-logo">BRYAN AGBAI</a>
+        <!-- Nav + CTA wrapper -->
+        <div class="mobile-menu" id="mobileMenu">
+          <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+              <li><a href="#hero" class="nav-link active">Home</a></li>
+              <li><a href="#work" class="nav-link">Work</a></li>
+              <li><a href="#about" class="nav-link">About</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
 
-      <!-- Hamburger toggle (mobile only) -->
-      <button class="nav-hamburger" id="navToggle" aria-label="Open navigation" aria-expanded="false"
-        aria-controls="mobileMenu">
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-      </button>
-
-      <!-- Nav + CTA wrapper -->
-      <div class="mobile-menu" id="mobileMenu">
-        <nav class="main-nav" aria-label="Main Navigation">
-          <ul class="nav-list">
-            <li><a href="#hero" class="nav-link active">Home</a></li>
-            <li><a href="#work" class="nav-link">Work</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-          </ul>
-        </nav>
-
-        <div class="nav-action">
-          <a href="mailto:[EMAIL_ADDRESS]" class="btn btn-nav-cta">
-            <span>Let's Talk</span>
-            <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"
-              xmlns="http://www.w3.org/2000/svg">
-              <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <!-- ==================== HERO SECTION (DARK) ==================== -->
-    <section class="section hero-section" id="hero">
-      <div class="container hero-container">
-        <!-- Hero Left Content -->
-        <div class="hero-content">
-          <div class="eyebrow-pill">BUILDER · LEARNER · DREAMER</div>
-
-          <div class="hero-headline-wrap">
-            <h1 class="hero-title">
-              Hi, I'm <span class="highlight-blue">Bryan.</span><br>
-              Developer, &amp;<br>
-              Product <span class="highlight-blue">Builder.</span>
-            </h1>
-            <!-- Dot matrix decorative grid -->
-            <div class="dot-matrix" aria-hidden="true">
-              <span></span><span></span><span></span>
-              <span></span><span></span><span></span>
-              <span></span><span></span><span></span>
-              <span></span><span></span><span></span>
-            </div>
-          </div>
-
-          <p class="hero-description">
-            I build digital products, explore real-world problems, and use technology to turn ideas into useful
-            solutions.
-          </p>
-
-          <!-- Focus Tags -->
-          <div class="focus-group">
-            <span class="focus-label">Currently focused on:</span>
-            <div class="focus-pills">
-              <span class="focus-pill">
-                <span class="radio-dot"></span>
-                Frontend Engineering
-              </span>
-              <span class="focus-pill">
-                <span class="radio-dot"></span>
-                UI/UX Design
-              </span>
-              <span class="focus-pill">
-                <span class="radio-dot"></span>
-                Product Development
-              </span>
-            </div>
-          </div>
-
-          <!-- CTA Action Buttons -->
-          <div class="hero-actions">
-            <a href="#work" class="btn btn-primary">
-              <span>View My Work</span>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="#about" class="btn btn-secondary-dark">
-              <span>More About Me</span>
-            </a>
-          </div>
-
-          <!-- Social Links Row -->
-          <div class="hero-socials">
-            <a href="https://github.com/zurixmedia" target="_blank" rel="noopener noreferrer" class="social-circle-btn"
-              aria-label="GitHub">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                <path fill-rule="evenodd" clip-rule="evenodd"
-                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-              </svg>
-            </a>
-            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn"
-              aria-label="YouTube">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <div class="nav-action">
+            <a href="mailto:[EMAIL_ADDRESS]" class="btn btn-nav-cta">
+              <span>Let's Talk</span>
+              <svg
+                class="icon-arrow"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
                 <path
-                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                  d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
             </a>
-            <a href="https://x.com/bryanzurix" target="_blank" rel="noopener noreferrer" class="social-circle-btn"
-              aria-label="X (Twitter)">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path
-                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-              </svg>
-            </a>
-            <a href="mailto:bryanzurixwhyte@gmail.com" class="social-circle-btn" aria-label="Email">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Hero Right Media -->
-        <div class="hero-media">
-          <div class="profile-card hero-profile-frame">
-            <img src="public/images/profile/hero.png" alt="Bryan Agbai working on a laptop" class="profile-img">
           </div>
         </div>
       </div>
-    </section>
+    </header>
 
-    <!-- ==================== SELECTED WORK / PROJECTS (LIGHT) ==================== -->
-    <section class="section projects-section" id="work">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-header-split">
-          <div>
-            <div class="section-eyebrow">SELECTED WORK</div>
-            <h2 class="section-title">Projects I've Built</h2>
-            <p class="section-subtitle">Real projects. Real problems. Real learning.</p>
-          </div>
-          <a href="https://github.com/zurixmedia" target="_blank" rel="noopener noreferrer"
-            class="btn btn-secondary-light">
-            <span>View all projects</span>
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
-        </div>
+    <main>
+      <!-- ==================== HERO SECTION (DARK) ==================== -->
+      <section class="section hero-section" id="hero">
+        <div class="container hero-container">
+          <!-- Hero Left Content -->
+          <div class="hero-content">
+            <div class="eyebrow-pill">BUILDER · LEARNER · DREAMER</div>
 
-        <!-- Projects Grid -->
-        <div class="projects-grid">
-
-          <!-- PROJECT 01: PROXI (FEATURED CARD) -->
-          <article class="project-card project-card-featured">
-            <div class="card-accent-tab"></div>
-
-            <div class="featured-card-grid">
-              <!-- Left Column: Details -->
-              <div class="project-details">
-                <span class="project-num">01</span>
-                <h3 class="project-title">Proxi</h3>
-                <div class="project-meta">Early-stage product · Pre-MVP / Waitlist</div>
-                <p class="project-desc">
-                  Exploring how technology can make finding trustworthy skilled professionals easier in Nigeria.
-                </p>
-
-                <!-- Category Tags -->
-                <div class="project-tags">
-                  <span class="tag"><span class="dot dot-green"></span>Product Design</span>
-                  <span class="tag"><span class="dot dot-blue"></span>Frontend</span>
-                  <span class="tag"><span class="dot dot-blue"></span>Branding</span>
-                  <span class="tag"><span class="dot dot-green"></span>Research</span>
-                </div>
-
-                <!-- Action Buttons -->
-                <div class="card-actions">
-                  <a href="proxi.html" class="btn btn-card-outline">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                      <polyline points="15 3 21 3 21 9"></polyline>
-                      <line x1="10" y1="14" x2="21" y2="3"></line>
-                    </svg>
-                    <span>View Case Study</span>
-                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                      <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </a>
-                  <a href="http://proxi-waitlist.vercel.app" class="btn btn-card-outline">
-                    <span>Live Waitlist</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M7 17L17 7M17 7H7M17 7V17" />
-                    </svg>
-                  </a>
-                  <a href="https://github.com/zurixmedia/proxi_waitlist-2-" target="_blank" rel="noopener noreferrer"
-                    class="btn btn-card-dark">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                      <path fill-rule="evenodd" clip-rule="evenodd"
-                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                    </svg>
-                    <span>GitHub</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M7 17L17 7M17 7H7M17 7V17" />
-                    </svg>
-                  </a>
-                </div>
-
-                <!-- Tech Stack Icons -->
-                <div class="tech-stack-row">
-                  <span class="tech-item"><span class="tech-badge-n">N</span> Next.js</span>
-                  <span class="tech-item"><span class="tech-badge-ts">TS</span> TypeScript</span>
-                  <span class="tech-item">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#38BDF8">
-                      <path
-                        d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.336 6.182 14.975 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.336 13.382 8.975 12 6.001 12z" />
-                    </svg>
-                    Tailwind CSS
-                  </span>
-                  <span class="tech-item">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#336791">
-                      <path
-                        d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V17a1 1 0 0 1-2 0v-.07A6 6 0 0 1 7.07 13H7a1 1 0 0 1 0-2h.07A6 6 0 0 1 11 7.07V7a1 1 0 0 1 2 0v.07A6 6 0 0 1 16.93 11H17a1 1 0 0 1 0 2h-.07A6 6 0 0 1 13 16.93z" />
-                    </svg>
-                    PostgreSQL
-                  </span>
-                </div>
-              </div>
-
-              <!-- Right Column: Visual Preview Mockup -->
-              <div class="featured-preview-wrap">
-                <div class="preview-img-container">
-                  <img src="public/images/projects/proxi.png" alt="Proxi web &amp; mobile preview" class="preview-img">
-                </div>
-
-                <!-- Handwritten Annotation -->
-                <div class="handwritten-annotation">
-                  <span class="handwritten-text">Early<br>Product.<br>Real<br>Problem.</span>
-                  <svg class="handwritten-arrow" width="34" height="42" viewBox="0 0 34 42" fill="none">
-                    <path d="M12 36C18 30 26 22 24 10C23 6 18 4 16 8" stroke="#111827" stroke-width="2.2"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                    <path d="M14 6L16 11L21 8" stroke="#111827" stroke-width="2.2" stroke-linecap="round"
-                      stroke-linejoin="round" />
-                  </svg>
-                </div>
-
-                <!-- Lime Green Brush Stroke Accent -->
-                <div class="lime-brush-accent" aria-hidden="true">
-                  <svg width="100" height="48" viewBox="0 0 100 48" fill="none">
-                    <path d="M5 28C22 24 45 18 90 22C95 23 88 34 72 38C50 44 20 40 8 36Z" fill="#C3DF22"
-                      fill-opacity="0.85" />
-                    <path d="M18 16C35 12 60 10 92 14C80 20 62 24 40 26Z" fill="#D4E938" fill-opacity="0.7" />
-                  </svg>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- SECONDARY ROW (2 EQUAL COLUMNS) -->
-          <div class="projects-subgrid">
-
-            <!-- PROJECT 02: GOODHEALTH -->
-            <article class="project-card project-card-secondary">
-              <div class="card-accent-tab"></div>
-
-              <div class="secondary-card-content">
-                <div class="secondary-info">
-                  <span class="project-num">02</span>
-                  <h3 class="project-title">GoodHealth</h3>
-                  <div class="project-meta">Healthcare web platform · Prototype</div>
-                  <p class="project-desc">
-                    A platform for healthcare membership, appointments and virtual consultations.
-                  </p>
-
-                  <div class="project-tags">
-                    <span class="tag"><span class="dot dot-green"></span>UI/UX Design</span>
-                    <span class="tag"><span class="dot dot-green"></span>Frontend</span>
-                    <span class="tag"><span class="dot dot-blue"></span>Research</span>
-                  </div>
-
-                  <div class="card-actions">
-                    <a href="goodhealth.html" class="btn btn-card-outline">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                      <span>View Case Study</span>
-                      <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
-                        <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                          stroke-width="1.8" />
-                      </svg>
-                    </a>
-                    <a href="https://goodhealth-2-ten.vercel.app/" class="btn btn-card-outline">
-                      <span>Live Demo</span>
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M7 17L17 7M17 7H7M17 7V17" />
-                      </svg>
-                    </a>
-                    <a href="https://github.com/zurixmedia/good_health" target="_blank" rel="noopener noreferrer" class="btn btn-card-dark">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                        <path fill-rule="evenodd" clip-rule="evenodd"
-                          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                      </svg>
-                      <span>GitHub</span>
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M7 17L17 7M17 7H7M17 7V17" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="secondary-preview">
-                  <img src="public/images/projects/goodhealth.png" alt="GoodHealth healthcare platform preview"
-                    class="preview-img-sub">
-                </div>
-              </div>
-
-              <div class="tech-stack-row">
-                <span class="tech-item"><span class="tech-badge-n">N</span> Next.js</span>
-                <span class="tech-item"><span class="tech-badge-ts">TS</span> TypeScript</span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#38BDF8">
-                    <path
-                      d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.336 6.182 14.975 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.336 13.382 8.975 12 6.001 12z" />
-                  </svg>
-                  Tailwind CSS
-                </span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#0C344B">
-                    <path
-                      d="M22.5 19.3L13.7 3.5c-.7-1.3-2.7-1.3-3.4 0L1.5 19.3c-.7 1.3.2 2.7 1.7 2.7h17.6c1.5 0 2.4-1.4 1.7-2.7zm-10.5-12l6.2 11.2H5.8l6.2-11.2z" />
-                  </svg>
-                  Prisma
-                </span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#336791">
-                    <path
-                      d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V17a1 1 0 0 1-2 0v-.07A6 6 0 0 1 7.07 13H7a1 1 0 0 1 0-2h.07A6 6 0 0 1 11 7.07V7a1 1 0 0 1 2 0v.07A6 6 0 0 1 16.93 11H17a1 1 0 0 1 0 2h-.07A6 6 0 0 1 13 16.93z" />
-                  </svg>
-                  PostgreSQL
-                </span>
-              </div>
-            </article>
-
-            <!-- PROJECT 03: LAUREATE'S SMILE CARE -->
-            <article class="project-card project-card-secondary">
-              <div class="card-accent-tab"></div>
-
-              <div class="secondary-card-content">
-                <div class="secondary-info">
-                  <span class="project-num">03</span>
-                  <h3 class="project-title">Laureate's Smile Care</h3>
-                  <div class="project-meta">Business website · Live</div>
-                  <p class="project-desc">
-                    A clean, responsive website for a dental clinic.
-                  </p>
-
-                  <div class="project-tags">
-                    <span class="tag"><span class="dot dot-green"></span>Design</span>
-                    <span class="tag"><span class="dot dot-blue"></span>Frontend</span>
-                    <span class="tag"><span class="dot dot-blue"></span>WordPress</span>
-                  </div>
-
-                  <div class="card-actions">
-                    <a href="laureates-smile-care.html" class="btn btn-card-outline">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                      <span>View Case Study</span>
-                      <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
-                        <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                          stroke-width="1.8" />
-                      </svg>
-                    </a>
-                    <a href="http://laureate-s-smile-care.vercel.app" class="btn btn-card-outline">
-                      <span>Live Website</span>
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M7 17L17 7M17 7H7M17 7V17" />
-                      </svg>
-                    </a>
-                    <a href="https://github.com/zurixmedia/Laureate-s-Smile-Care" target="_blank"
-                      rel="noopener noreferrer" class="btn btn-card-dark">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                        <path fill-rule="evenodd" clip-rule="evenodd"
-                          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                      </svg>
-                      <span>GitHub</span>
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M7 17L17 7M17 7H7M17 7V17" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="secondary-preview">
-                  <img src="public/images/projects/laureates-smile-care.png"
-                    alt="Laureate's Smile Care dental website preview" class="preview-img-sub">
-                </div>
-              </div>
-
-              <div class="tech-stack-row">
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#21759B">
-                    <path
-                      d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-8.86 10a8.87 8.87 0 0 1 1.48-4.88l4.47 12.27A8.88 8.88 0 0 1 3.14 12zm8.86 8.87a8.8 8.8 0 0 1-2.52-.37l2.84-8.24 2.91 7.97a8.77 8.77 0 0 1-3.23.64zm1.26-12.78c.55 0 1.39-.07 1.39-.07a.49.49 0 0 0 0-.98s-.86.1-1.42.1h-2c-.56 0-1.42-.1-1.42-.1a.49.49 0 0 0 0 .98s.84.07 1.39.07l2.06 6.16-2.91 8.7-4.86-14.86c.55 0 1.39-.07 1.39-.07a.49.49 0 0 0 0-.98s-.86.1-1.42.1h-.5a8.74 8.74 0 0 1 7.89-4.87 8.84 8.84 0 0 1 6.13 2.45c-.06.1-.11.2-.18.33l-2.48 7.37zm6.47 4.78a8.85 8.85 0 0 1-1.12 4.29l-3.69-10.66c.58 0 1.13-.07 1.13-.07a.49.49 0 0 0 0-.98s-.86.1-1.42.1h-.25A8.84 8.84 0 0 1 19.73 12.87z" />
-                  </svg>
-                  WordPress
-                </span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#777BB4">
-                    <path
-                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14h-2v-4h2v4zm0-6h-2V7h2v3zm4 6h-2V7h2v9z" />
-                  </svg>
-                  PHP
-                </span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#E34F26">
-                    <path
-                      d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z" />
-                  </svg>
-                  HTML
-                </span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#1572B6">
-                    <path
-                      d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z" />
-                  </svg>
-                  CSS
-                </span>
-                <span class="tech-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7DF1E">
-                    <path
-                      d="M3 3h18v18H3V3zm11.5 13.5c0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5v-6h-2v6c0 .3-.2.5-.5.5s-.5-.2-.5-.5v-6h-2v6zm-6.5-1.5c.5.9 1.4 1.5 2.5 1.5s2-.6 2-1.5c0-1-.8-1.4-2-1.8l-.5-.2c-1.5-.5-2.5-1.2-2.5-2.5 0-1.4 1.1-2.5 2.5-2.5s2.1.8 2.4 1.8l-1.8.8c-.1-.4-.4-.6-.6-.6s-.5.2-.5.5c0 .3.3.5 1 .8l.5.2c1.7.6 3 1.3 3 2.8 0 1.7-1.3 3-3 3-1.8 0-3.1-1.1-3.5-2.5l2-.8z" />
-                  </svg>
-                  JavaScript
-                </span>
-              </div>
-            </article>
-          </div>
-
-          <!-- OPEN SOURCE CODE BANNER -->
-          <div class="open-source-banner">
-            <div class="os-left">
-              <div class="os-icon-box">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                  <path fill-rule="evenodd" clip-rule="evenodd"
-                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                </svg>
-              </div>
-              <div class="os-text-block">
-                <h4 class="os-title">All my code is open.</h4>
-                <p class="os-desc">You can explore the source code, raise issues, or even contribute!</p>
+            <div class="hero-headline-wrap">
+              <h1 class="hero-title">
+                Hi, I'm <span class="highlight-blue">Bryan.</span><br />
+                Developer, &amp;<br />
+                Product <span class="highlight-blue">Builder.</span>
+              </h1>
+              <!-- Dot matrix decorative grid -->
+              <div class="dot-matrix" aria-hidden="true">
+                <span></span><span></span><span></span> <span></span
+                ><span></span><span></span> <span></span><span></span
+                ><span></span> <span></span><span></span><span></span>
               </div>
             </div>
 
-            <div class="os-center">
-              <div class="tip-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
+            <p class="hero-description">
+              I build digital products, explore real-world problems, and use
+              technology to turn ideas into useful solutions.
+            </p>
+
+            <!-- Focus Tags -->
+            <div class="focus-group">
+              <span class="focus-label">Currently focused on:</span>
+              <div class="focus-pills">
+                <span class="focus-pill">
+                  <span class="radio-dot"></span>
+                  Frontend Engineering
+                </span>
+                <span class="focus-pill">
+                  <span class="radio-dot"></span>
+                  UI/UX Design
+                </span>
+                <span class="focus-pill">
+                  <span class="radio-dot"></span>
+                  Product Development
+                </span>
+              </div>
+            </div>
+
+            <!-- CTA Action Buttons -->
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary">
+                <span>View My Work</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path
-                    d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5">
-                  </path>
-                  <path d="M9 18h6"></path>
-                  <path d="M10 22h4"></path>
-                </svg>
-              </div>
-              <div>
-                <strong class="tip-label">Tip</strong>
-                <p class="tip-text">Each repository includes setup instructions, screenshots and details about what I
-                  built and learned.</p>
-              </div>
-            </div>
-
-            <div class="os-right">
-              <a href="https://github.com/zurixmedia?tab=repositories" target="_blank" rel="noopener noreferrer"
-                class="btn btn-card-dark btn-os-cta">
-                <span>View All Repositories</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                    d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
                 </svg>
               </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== HOW I APPROACH BUILDING (LIGHT) ==================== -->
-    <section class="section process-section" id="process">
-      <div class="container">
-        <div class="section-eyebrow">MY PROCESS</div>
-        <h2 class="section-title">How I Approach Building</h2>
-        <p class="section-subtitle">A simple process that helps me turn ideas into useful products.</p>
-
-        <!-- Process Flow -->
-        <div class="process-pipeline">
-
-          <!-- Step 01 -->
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
-                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
-                <path d="M9 12h6"></path>
-                <path d="M9 16h6"></path>
-              </svg>
-            </div>
-            <span class="step-number">01</span>
-            <h3 class="step-title">Understand</h3>
-            <p class="step-desc">Research the problem, listen to users and define the real need.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <!-- Step 02 -->
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
-                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
-                <path d="M2 2l7.586 7.586"></path>
-                <circle cx="11" cy="11" r="2"></circle>
-              </svg>
-            </div>
-            <span class="step-number">02</span>
-            <h3 class="step-title">Design</h3>
-            <p class="step-desc">Wireframe, design and plan the best experience.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <!-- Step 03 -->
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <span class="step-number">03</span>
-            <h3 class="step-title">Build</h3>
-            <p class="step-desc">Write clean code and bring the product to life.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <!-- Step 04 -->
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                <line x1="12" y1="8" x2="12" y2="12"></line>
-                <line x1="12" y1="16" x2="12.01" y2="16"></line>
-              </svg>
-            </div>
-            <span class="step-number">04</span>
-            <h3 class="step-title">Test</h3>
-            <p class="step-desc">Get feedback, find what works and what doesn't.</p>
-          </div>
-
-          <div class="process-connector" aria-hidden="true">
-            <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
-              <path d="M0 8H32M32 8L25 2M32 8L25 14" stroke="#111827" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <!-- Step 05 -->
-          <div class="process-step">
-            <div class="step-icon-circle">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z">
-                </path>
-                <path
-                  d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
-                </path>
-                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
-                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
-              </svg>
-            </div>
-            <span class="step-number">05</span>
-            <h3 class="step-title">Iterate</h3>
-            <p class="step-desc">Keep improving and learning with every iteration.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== ABOUT SECTION (DARK) ==================== -->
-    <section class="section about-section" id="about">
-      <div class="container">
-        <div class="about-grid">
-
-          <!-- Left Column: Biography -->
-          <div class="about-bio">
-            <div class="section-eyebrow">ABOUT ME</div>
-            <h2 class="about-title">Who I Am</h2>
-            <p class="about-text">
-              I'm 15 years old and based in Nigeria. I'm passionate about technology, design and building products that
-              solve real problems.
-            </p>
-            <p class="about-text">
-              I enjoy learning by doing — exploring new tools, building projects and improving my skills every day.
-            </p>
-            <div class="about-action">
-              <a href="#contact" class="btn btn-secondary-dark">
+              <a href="#about" class="btn btn-secondary-dark">
                 <span>More About Me</span>
-                <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
-                  <path d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12" stroke="currentColor"
-                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
               </a>
             </div>
-          </div>
 
-          <!-- Center Column: Profile Photo -->
-          <div class="about-media">
-            <div class="profile-card about-profile-frame">
-              <img src="public/images/profile/about.png" alt="Bryan Agbai portrait" class="profile-img">
-            </div>
-          </div>
-
-          <!-- Right Column: Skills & Learning Lists -->
-          <div class="about-skills-wrap">
-
-            <div class="skills-col">
-              <h3 class="skills-heading">Core Skills</h3>
-              <ul class="skills-list">
-                <li>HTML &amp; CSS</li>
-                <li>JavaScript &amp; TypeScript</li>
-                <li>React &amp; Next.js</li>
-                <li>UI/UX Design (Figma)</li>
-                <li>WordPress</li>
-                <li>Problem Solving</li>
-              </ul>
-            </div>
-
-            <div class="skills-col">
-              <h3 class="skills-heading">Currently Learning</h3>
-              <ul class="skills-list">
-                <li>Advanced React &amp; Next.js</li>
-                <li>Backend Development</li>
-                <li>Databases &amp; APIs</li>
-                <li>Product Management</li>
-                <li>System Design Basics</li>
-                <li>Open Source Contributions</li>
-              </ul>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== WHAT'S NEXT (LIGHT) ==================== -->
-    <section class="section whats-next-section" id="whats-next">
-      <div class="container">
-        <div class="whats-next-layout">
-
-          <!-- Left Column: Title & Mission -->
-          <div class="whats-next-left">
-            <div class="section-eyebrow">WHAT'S NEXT</div>
-            <h2 class="whats-next-title">Building a Bigger Future</h2>
-            <p class="whats-next-desc">
-              I'm focused on becoming a stronger product engineer — someone who can take an idea from problem discovery
-              to a working product.
-            </p>
-          </div>
-
-          <!-- Divider -->
-          <div class="whats-next-divider" aria-hidden="true"></div>
-
-          <!-- Right Column: 3 Priority Goals -->
-          <div class="whats-next-right">
-
-            <div class="next-goal-item">
-              <div class="goal-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
-                  <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
-                  <path d="M9 12l2 2 4-4"></path>
-                </svg>
-              </div>
-              <div class="goal-content">
-                <span class="goal-num">01</span>
-                <p class="goal-text"><strong>Build complete</strong> products from idea to launch</p>
-              </div>
-            </div>
-
-            <div class="next-goal-item">
-              <div class="goal-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="2" y1="12" x2="22" y2="12"></line>
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                  </path>
-                </svg>
-              </div>
-              <div class="goal-content">
-                <span class="goal-num">02</span>
-                <p class="goal-text"><strong>Deepen my</strong> engineering and backend skills</p>
-              </div>
-            </div>
-
-            <div class="next-goal-item">
-              <div class="goal-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                  <line x1="3" y1="9" x2="21" y2="9"></line>
-                  <line x1="9" y1="21" x2="9" y2="9"></line>
-                </svg>
-              </div>
-              <div class="goal-content">
-                <span class="goal-num">03</span>
-                <p class="goal-text"><strong>Work on meaningful</strong> projects that create a real impact.</p>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ==================== FOOTER (DARK) ==================== -->
-  <footer class="site-footer" id="contact">
-    <div class="container footer-container">
-
-      <!-- Top Call to Action Banner -->
-      <div class="footer-top-grid">
-
-        <!-- Left Display Headline with Blue Arc -->
-        <div class="footer-headline-col">
-          <div class="swoosh-wrap">
-            <svg class="footer-swoosh" width="120" height="20" viewBox="0 0 120 20" fill="none">
-              <path d="M2 18C40 2 80 2 118 10" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" />
-            </svg>
-          </div>
-          <h2 class="footer-title">
-            Let's build something<br>
-            great <span class="highlight-blue">together.</span>
-          </h2>
-        </div>
-
-        <!-- Email Column -->
-        <div class="footer-info-col">
-          <span class="footer-label">Email</span>
-          <a href="mailto:bryanzurixwhyte@gmail.com" class="footer-val-link">bryanzurixwhyte@gmail.com</a>
-        </div>
-
-        <!-- Location Column -->
-        <div class="footer-info-col">
-          <span class="footer-label">Location</span>
-          <span class="footer-val">Nigeria</span>
-        </div>
-
-        <!-- Socials Column -->
-        <div class="footer-social-col">
-          <span class="footer-label">Find me on</span>
-          <div class="footer-social-row">
-            <div class="social-btn-group">
-              <a href="https://github.com/zurixmedia" target="_blank" rel="noopener noreferrer"
-                class="social-circle-btn" aria-label="GitHub">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                  <path fill-rule="evenodd" clip-rule="evenodd"
-                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                </svg>
-              </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn"
-                aria-label="YouTube">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <!-- Social Links Row -->
+            <div class="hero-socials">
+              <a
+                href="https://github.com/zurixmedia"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-circle-btn"
+                aria-label="GitHub"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
                   <path
-                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                  />
                 </svg>
               </a>
-              <a href="https://x.com/bryanzurix" target="_blank" rel="noopener noreferrer" class="social-circle-btn"
-                aria-label="X (Twitter)">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <a
+                href="https://x.com/bryanzurix"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-circle-btn"
+                aria-label="X (Twitter)"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
                   <path
-                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
                 </svg>
               </a>
-              <a href="mailto:bryanzurixwhyte@gmail.com" class="social-circle-btn" aria-label="Email">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
+              <a
+                href="mailto:bryanzurixwhyte@gmail.com"
+                class="social-circle-btn"
+                aria-label="Email"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
                   <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                 </svg>
               </a>
             </div>
+          </div>
 
-            <!-- Lime Green Angle Accent -->
-            <div class="lime-chevron-accent" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M22 2L4 12L22 22" stroke="#C3DF22" stroke-width="3" stroke-linecap="round"
-                  stroke-linejoin="round" />
+          <!-- Hero Right Media -->
+          <div class="hero-media">
+            <div class="profile-card hero-profile-frame">
+              <img
+                src="public/images/profile/hero.png"
+                alt="Bryan Agbai working on a laptop"
+                class="profile-img"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SELECTED WORK / PROJECTS (LIGHT) ==================== -->
+      <section class="section projects-section" id="work">
+        <div class="container">
+          <!-- Section Header -->
+          <div class="section-header-split">
+            <div>
+              <div class="section-eyebrow">SELECTED WORK</div>
+              <h2 class="section-title">Projects I've Built</h2>
+              <p class="section-subtitle">
+                Real projects. Real problems. Real learning.
+              </p>
+            </div>
+            <a
+              href="https://github.com/zurixmedia"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary-light"
+            >
+              <span>View all projects</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
               </svg>
+            </a>
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="projects-grid">
+            <!-- PROJECT 01: PROXI (FEATURED CARD) -->
+            <article class="project-card project-card-featured">
+              <div class="card-accent-tab"></div>
+
+              <div class="featured-card-grid">
+                <!-- Left Column: Details -->
+                <div class="project-details">
+                  <span class="project-num">01</span>
+                  <h3 class="project-title">Proxi</h3>
+                  <div class="project-meta">
+                    Early-stage product · Pre-MVP / Waitlist
+                  </div>
+                  <p class="project-desc">
+                    Exploring how technology can make finding trustworthy
+                    skilled professionals easier in Nigeria.
+                  </p>
+
+                  <!-- Category Tags -->
+                  <div class="project-tags">
+                    <span class="tag"
+                      ><span class="dot dot-green"></span>Product Design</span
+                    >
+                    <span class="tag"
+                      ><span class="dot dot-blue"></span>Frontend</span
+                    >
+                    <span class="tag"
+                      ><span class="dot dot-blue"></span>Branding</span
+                    >
+                    <span class="tag"
+                      ><span class="dot dot-green"></span>Research</span
+                    >
+                  </div>
+
+                  <!-- Action Buttons -->
+                  <div class="card-actions">
+                    <a href="proxi.html" class="btn btn-card-outline">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                        ></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                      </svg>
+                      <span>View Case Study</span>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                      >
+                        <path
+                          d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </a>
+                    <a
+                      href="http://proxi-waitlist.vercel.app"
+                      class="btn btn-card-outline"
+                    >
+                      <span>Live Waitlist</span>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path d="M7 17L17 7M17 7H7M17 7V17" />
+                      </svg>
+                    </a>
+                    <a
+                      href="https://github.com/zurixmedia/proxi_waitlist-2-"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-card-dark"
+                    >
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                        />
+                      </svg>
+                      <span>GitHub</span>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path d="M7 17L17 7M17 7H7M17 7V17" />
+                      </svg>
+                    </a>
+                  </div>
+
+                  <!-- Tech Stack Icons -->
+                  <div class="tech-stack-row">
+                    <span class="tech-item"
+                      ><span class="tech-badge-n">N</span> Next.js</span
+                    >
+                    <span class="tech-item"
+                      ><span class="tech-badge-ts">TS</span> TypeScript</span
+                    >
+                    <span class="tech-item">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="#38BDF8"
+                      >
+                        <path
+                          d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.336 6.182 14.975 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.336 13.382 8.975 12 6.001 12z"
+                        />
+                      </svg>
+                      Tailwind CSS
+                    </span>
+                    <span class="tech-item">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="#336791"
+                      >
+                        <path
+                          d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V17a1 1 0 0 1-2 0v-.07A6 6 0 0 1 7.07 13H7a1 1 0 0 1 0-2h.07A6 6 0 0 1 11 7.07V7a1 1 0 0 1 2 0v.07A6 6 0 0 1 16.93 11H17a1 1 0 0 1 0 2h-.07A6 6 0 0 1 13 16.93z"
+                        />
+                      </svg>
+                      PostgreSQL
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Right Column: Visual Preview Mockup -->
+                <div class="featured-preview-wrap">
+                  <div class="preview-img-container">
+                    <img
+                      src="public/images/projects/proxi.png"
+                      alt="Proxi web &amp; mobile preview"
+                      class="preview-img"
+                    />
+                  </div>
+
+                  <!-- Handwritten Annotation -->
+                  <div class="handwritten-annotation">
+                    <span class="handwritten-text"
+                      >Early<br />Product.<br />Real<br />Problem.</span
+                    >
+                    <svg
+                      class="handwritten-arrow"
+                      width="34"
+                      height="42"
+                      viewBox="0 0 34 42"
+                      fill="none"
+                    >
+                      <path
+                        d="M12 36C18 30 26 22 24 10C23 6 18 4 16 8"
+                        stroke="#111827"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M14 6L16 11L21 8"
+                        stroke="#111827"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+
+                  <!-- Lime Green Brush Stroke Accent -->
+                  <div class="lime-brush-accent" aria-hidden="true">
+                    <svg
+                      width="100"
+                      height="48"
+                      viewBox="0 0 100 48"
+                      fill="none"
+                    >
+                      <path
+                        d="M5 28C22 24 45 18 90 22C95 23 88 34 72 38C50 44 20 40 8 36Z"
+                        fill="#C3DF22"
+                        fill-opacity="0.85"
+                      />
+                      <path
+                        d="M18 16C35 12 60 10 92 14C80 20 62 24 40 26Z"
+                        fill="#D4E938"
+                        fill-opacity="0.7"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- SECONDARY ROW (2 EQUAL COLUMNS) -->
+            <div class="projects-subgrid">
+              <!-- PROJECT 02: GOODHEALTH -->
+              <article class="project-card project-card-secondary">
+                <div class="card-accent-tab"></div>
+
+                <div class="secondary-card-content">
+                  <div class="secondary-info">
+                    <span class="project-num">02</span>
+                    <h3 class="project-title">GoodHealth</h3>
+                    <div class="project-meta">
+                      Healthcare web platform · Prototype
+                    </div>
+                    <p class="project-desc">
+                      A platform for healthcare membership, appointments and
+                      virtual consultations.
+                    </p>
+
+                    <div class="project-tags">
+                      <span class="tag"
+                        ><span class="dot dot-green"></span>UI/UX Design</span
+                      >
+                      <span class="tag"
+                        ><span class="dot dot-green"></span>Frontend</span
+                      >
+                      <span class="tag"
+                        ><span class="dot dot-blue"></span>Research</span
+                      >
+                    </div>
+
+                    <div class="card-actions">
+                      <a href="goodhealth.html" class="btn btn-card-outline">
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                          ></path>
+                          <polyline points="15 3 21 3 21 9"></polyline>
+                          <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                        <span>View Case Study</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                        >
+                          <path
+                            d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                          />
+                        </svg>
+                      </a>
+                      <a
+                        href="https://goodhealth-2-ten.vercel.app/"
+                        class="btn btn-card-outline"
+                      >
+                        <span>Live Demo</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                      </a>
+                      <a
+                        href="https://github.com/zurixmedia/good_health"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-card-dark"
+                      >
+                        <svg
+                          width="15"
+                          height="15"
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                          />
+                        </svg>
+                        <span>GitHub</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="secondary-preview">
+                    <img
+                      src="public/images/projects/goodhealth.png"
+                      alt="GoodHealth healthcare platform preview"
+                      class="preview-img-sub"
+                    />
+                  </div>
+                </div>
+
+                <div class="tech-stack-row">
+                  <span class="tech-item"
+                    ><span class="tech-badge-n">N</span> Next.js</span
+                  >
+                  <span class="tech-item"
+                    ><span class="tech-badge-ts">TS</span> TypeScript</span
+                  >
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#38BDF8"
+                    >
+                      <path
+                        d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.336 6.182 14.975 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.336 13.382 8.975 12 6.001 12z"
+                      />
+                    </svg>
+                    Tailwind CSS
+                  </span>
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#0C344B"
+                    >
+                      <path
+                        d="M22.5 19.3L13.7 3.5c-.7-1.3-2.7-1.3-3.4 0L1.5 19.3c-.7 1.3.2 2.7 1.7 2.7h17.6c1.5 0 2.4-1.4 1.7-2.7zm-10.5-12l6.2 11.2H5.8l6.2-11.2z"
+                      />
+                    </svg>
+                    Prisma
+                  </span>
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#336791"
+                    >
+                      <path
+                        d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V17a1 1 0 0 1-2 0v-.07A6 6 0 0 1 7.07 13H7a1 1 0 0 1 0-2h.07A6 6 0 0 1 11 7.07V7a1 1 0 0 1 2 0v.07A6 6 0 0 1 16.93 11H17a1 1 0 0 1 0 2h-.07A6 6 0 0 1 13 16.93z"
+                      />
+                    </svg>
+                    PostgreSQL
+                  </span>
+                </div>
+              </article>
+
+              <!-- PROJECT 03: LAUREATE'S SMILE CARE -->
+              <article class="project-card project-card-secondary">
+                <div class="card-accent-tab"></div>
+
+                <div class="secondary-card-content">
+                  <div class="secondary-info">
+                    <span class="project-num">03</span>
+                    <h3 class="project-title">Laureate's Smile Care</h3>
+                    <div class="project-meta">Business website · Live</div>
+                    <p class="project-desc">
+                      A clean, responsive website for a dental clinic.
+                    </p>
+
+                    <div class="project-tags">
+                      <span class="tag"
+                        ><span class="dot dot-green"></span>Design</span
+                      >
+                      <span class="tag"
+                        ><span class="dot dot-blue"></span>Frontend</span
+                      >
+                      <span class="tag"
+                        ><span class="dot dot-blue"></span>WordPress</span
+                      >
+                    </div>
+
+                    <div class="card-actions">
+                      <a
+                        href="laureates-smile-care.html"
+                        class="btn btn-card-outline"
+                      >
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                          ></path>
+                          <polyline points="15 3 21 3 21 9"></polyline>
+                          <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                        <span>View Case Study</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                        >
+                          <path
+                            d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                          />
+                        </svg>
+                      </a>
+                      <a
+                        href="http://laureate-s-smile-care.vercel.app"
+                        class="btn btn-card-outline"
+                      >
+                        <span>Live Website</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                      </a>
+                      <a
+                        href="https://github.com/zurixmedia/Laureate-s-Smile-Care"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-card-dark"
+                      >
+                        <svg
+                          width="15"
+                          height="15"
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                          />
+                        </svg>
+                        <span>GitHub</span>
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        >
+                          <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="secondary-preview">
+                    <img
+                      src="public/images/projects/laureates-smile-care.png"
+                      alt="Laureate's Smile Care dental website preview"
+                      class="preview-img-sub"
+                    />
+                  </div>
+                </div>
+
+                <div class="tech-stack-row">
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#21759B"
+                    >
+                      <path
+                        d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-8.86 10a8.87 8.87 0 0 1 1.48-4.88l4.47 12.27A8.88 8.88 0 0 1 3.14 12zm8.86 8.87a8.8 8.8 0 0 1-2.52-.37l2.84-8.24 2.91 7.97a8.77 8.77 0 0 1-3.23.64zm1.26-12.78c.55 0 1.39-.07 1.39-.07a.49.49 0 0 0 0-.98s-.86.1-1.42.1h-2c-.56 0-1.42-.1-1.42-.1a.49.49 0 0 0 0 .98s.84.07 1.39.07l2.06 6.16-2.91 8.7-4.86-14.86c.55 0 1.39-.07 1.39-.07a.49.49 0 0 0 0-.98s-.86.1-1.42.1h-.5a8.74 8.74 0 0 1 7.89-4.87 8.84 8.84 0 0 1 6.13 2.45c-.06.1-.11.2-.18.33l-2.48 7.37zm6.47 4.78a8.85 8.85 0 0 1-1.12 4.29l-3.69-10.66c.58 0 1.13-.07 1.13-.07a.49.49 0 0 0 0-.98s-.86.1-1.42.1h-.25A8.84 8.84 0 0 1 19.73 12.87z"
+                      />
+                    </svg>
+                    WordPress
+                  </span>
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#777BB4"
+                    >
+                      <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14h-2v-4h2v4zm0-6h-2V7h2v3zm4 6h-2V7h2v9z"
+                      />
+                    </svg>
+                    PHP
+                  </span>
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#E34F26"
+                    >
+                      <path
+                        d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z"
+                      />
+                    </svg>
+                    HTML
+                  </span>
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#1572B6"
+                    >
+                      <path
+                        d="M1.5 0h21l-1.9 21.7L12 24l-8.6-2.3L1.5 0zm17.4 5.3H5.1l.4 4.5h12.5l-.5 5.5-5.5 1.5-5.5-1.5-.3-3.2h3.4l.2 1.3 2.2.6 2.2-.6.2-2.4H5.8L4.6 2.3h14.7l-.4 3z"
+                      />
+                    </svg>
+                    CSS
+                  </span>
+                  <span class="tech-item">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="#F7DF1E"
+                    >
+                      <path
+                        d="M3 3h18v18H3V3zm11.5 13.5c0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5v-6h-2v6c0 .3-.2.5-.5.5s-.5-.2-.5-.5v-6h-2v6zm-6.5-1.5c.5.9 1.4 1.5 2.5 1.5s2-.6 2-1.5c0-1-.8-1.4-2-1.8l-.5-.2c-1.5-.5-2.5-1.2-2.5-2.5 0-1.4 1.1-2.5 2.5-2.5s2.1.8 2.4 1.8l-1.8.8c-.1-.4-.4-.6-.6-.6s-.5.2-.5.5c0 .3.3.5 1 .8l.5.2c1.7.6 3 1.3 3 2.8 0 1.7-1.3 3-3 3-1.8 0-3.1-1.1-3.5-2.5l2-.8z"
+                      />
+                    </svg>
+                    JavaScript
+                  </span>
+                </div>
+              </article>
+            </div>
+
+            <!-- OPEN SOURCE CODE BANNER -->
+            <div class="open-source-banner">
+              <div class="os-left">
+                <div class="os-icon-box">
+                  <svg
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                    />
+                  </svg>
+                </div>
+                <div class="os-text-block">
+                  <h4 class="os-title">All my code is open.</h4>
+                  <p class="os-desc">
+                    You can explore the source code, raise issues, or even
+                    contribute!
+                  </p>
+                </div>
+              </div>
+
+              <div class="os-center">
+                <div class="tip-icon">
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+                    ></path>
+                    <path d="M9 18h6"></path>
+                    <path d="M10 22h4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong class="tip-label">Tip</strong>
+                  <p class="tip-text">
+                    Each repository includes setup instructions, screenshots and
+                    details about what I built and learned.
+                  </p>
+                </div>
+              </div>
+
+              <div class="os-right">
+                <a
+                  href="https://github.com/zurixmedia?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-card-dark btn-os-cta"
+                >
+                  <span>View All Repositories</span>
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== HOW I APPROACH BUILDING (LIGHT) ==================== -->
+      <section class="section process-section" id="process">
+        <div class="container">
+          <div class="section-eyebrow">MY PROCESS</div>
+          <h2 class="section-title">How I Approach Building</h2>
+          <p class="section-subtitle">
+            A simple process that helps me turn ideas into useful products.
+          </p>
+
+          <!-- Process Flow -->
+          <div class="process-pipeline">
+            <!-- Step 01 -->
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+                  ></path>
+                  <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                  <path d="M9 12h6"></path>
+                  <path d="M9 16h6"></path>
+                </svg>
+              </div>
+              <span class="step-number">01</span>
+              <h3 class="step-title">Understand</h3>
+              <p class="step-desc">
+                Research the problem, listen to users and define the real need.
+              </p>
+            </div>
+
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <!-- Step 02 -->
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <span class="step-number">02</span>
+              <h3 class="step-title">Design</h3>
+              <p class="step-desc">
+                Wireframe, design and plan the best experience.
+              </p>
+            </div>
+
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <!-- Step 03 -->
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="step-number">03</span>
+              <h3 class="step-title">Build</h3>
+              <p class="step-desc">
+                Write clean code and bring the product to life.
+              </p>
+            </div>
+
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <!-- Step 04 -->
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                  ></path>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </div>
+              <span class="step-number">04</span>
+              <h3 class="step-title">Test</h3>
+              <p class="step-desc">
+                Get feedback, find what works and what doesn't.
+              </p>
+            </div>
+
+            <div class="process-connector" aria-hidden="true">
+              <svg width="36" height="16" viewBox="0 0 36 16" fill="none">
+                <path
+                  d="M0 8H32M32 8L25 2M32 8L25 14"
+                  stroke="#111827"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <!-- Step 05 -->
+            <div class="process-step">
+              <div class="step-icon-circle">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"
+                  ></path>
+                  <path
+                    d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"
+                  ></path>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                </svg>
+              </div>
+              <span class="step-number">05</span>
+              <h3 class="step-title">Iterate</h3>
+              <p class="step-desc">
+                Keep improving and learning with every iteration.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT SECTION (DARK) ==================== -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <!-- Left Column: Biography -->
+            <div class="about-bio">
+              <div class="section-eyebrow">ABOUT ME</div>
+              <h2 class="about-title">Who I Am</h2>
+              <p class="about-text">
+                I'm 15 years old and based in Nigeria. I'm passionate about
+                technology, design and building products that solve real
+                problems.
+              </p>
+              <p class="about-text">
+                I enjoy learning by doing — exploring new tools, building
+                projects and improving my skills every day.
+              </p>
+              <div class="about-action">
+                <a href="#contact" class="btn btn-secondary-dark">
+                  <span>More About Me</span>
+                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M3.33337 8H12.6667M12.6667 8L8.66671 4M12.6667 8L8.66671 12"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Center Column: Profile Photo -->
+            <div class="about-media">
+              <div class="profile-card about-profile-frame">
+                <img
+                  src="public/images/profile/about.png"
+                  alt="Bryan Agbai portrait"
+                  class="profile-img"
+                />
+              </div>
+            </div>
+
+            <!-- Right Column: Skills & Learning Lists -->
+            <div class="about-skills-wrap">
+              <div class="skills-col">
+                <h3 class="skills-heading">Core Skills</h3>
+                <ul class="skills-list">
+                  <li>HTML &amp; CSS</li>
+                  <li>JavaScript &amp; TypeScript</li>
+                  <li>React &amp; Next.js</li>
+                  <li>UI/UX Design (Figma)</li>
+                  <li>WordPress</li>
+                  <li>Problem Solving</li>
+                </ul>
+              </div>
+
+              <div class="skills-col">
+                <h3 class="skills-heading">Currently Learning</h3>
+                <ul class="skills-list">
+                  <li>Advanced React &amp; Next.js</li>
+                  <li>Backend Development</li>
+                  <li>Databases &amp; APIs</li>
+                  <li>Product Management</li>
+                  <li>System Design Basics</li>
+                  <li>Open Source Contributions</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== WHAT'S NEXT (LIGHT) ==================== -->
+      <section class="section whats-next-section" id="whats-next">
+        <div class="container">
+          <div class="whats-next-layout">
+            <!-- Left Column: Title & Mission -->
+            <div class="whats-next-left">
+              <div class="section-eyebrow">WHAT'S NEXT</div>
+              <h2 class="whats-next-title">Building a Bigger Future</h2>
+              <p class="whats-next-desc">
+                I'm focused on becoming a stronger product engineer — someone
+                who can take an idea from problem discovery to a working
+                product.
+              </p>
+            </div>
+
+            <!-- Divider -->
+            <div class="whats-next-divider" aria-hidden="true"></div>
+
+            <!-- Right Column: 3 Priority Goals -->
+            <div class="whats-next-right">
+              <div class="next-goal-item">
+                <div class="goal-icon">
+                  <svg
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+                    ></path>
+                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                    <path d="M9 12l2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div class="goal-content">
+                  <span class="goal-num">01</span>
+                  <p class="goal-text">
+                    <strong>Build complete</strong> products from idea to launch
+                  </p>
+                </div>
+              </div>
+
+              <div class="next-goal-item">
+                <div class="goal-icon">
+                  <svg
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path
+                      d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                    ></path>
+                  </svg>
+                </div>
+                <div class="goal-content">
+                  <span class="goal-num">02</span>
+                  <p class="goal-text">
+                    <strong>Deepen my</strong> engineering and backend skills
+                  </p>
+                </div>
+              </div>
+
+              <div class="next-goal-item">
+                <div class="goal-icon">
+                  <svg
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="3"
+                      y="3"
+                      width="18"
+                      height="18"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="3" y1="9" x2="21" y2="9"></line>
+                    <line x1="9" y1="21" x2="9" y2="9"></line>
+                  </svg>
+                </div>
+                <div class="goal-content">
+                  <span class="goal-num">03</span>
+                  <p class="goal-text">
+                    <strong>Work on meaningful</strong> projects that create a
+                    real impact.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER (DARK) ==================== -->
+    <footer class="site-footer" id="contact">
+      <div class="container footer-container">
+        <!-- Top Call to Action Banner -->
+        <div class="footer-top-grid">
+          <!-- Left Display Headline with Blue Arc -->
+          <div class="footer-headline-col">
+            <div class="swoosh-wrap">
+              <svg
+                class="footer-swoosh"
+                width="120"
+                height="20"
+                viewBox="0 0 120 20"
+                fill="none"
+              >
+                <path
+                  d="M2 18C40 2 80 2 118 10"
+                  stroke="#3B82F6"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h2 class="footer-title">
+              Let's build something<br />
+              great <span class="highlight-blue">together.</span>
+            </h2>
+          </div>
+
+          <!-- Email Column -->
+          <div class="footer-info-col">
+            <span class="footer-label">Email</span>
+            <a href="mailto:bryanzurixwhyte@gmail.com" class="footer-val-link"
+              >bryanzurixwhyte@gmail.com</a
+            >
+          </div>
+
+          <!-- Location Column -->
+          <div class="footer-info-col">
+            <span class="footer-label">Location</span>
+            <span class="footer-val">Nigeria</span>
+          </div>
+
+          <!-- Socials Column -->
+          <div class="footer-social-col">
+            <span class="footer-label">Find me on</span>
+            <div class="footer-social-row">
+              <div class="social-btn-group">
+                <a
+                  href="https://github.com/zurixmedia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-circle-btn"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://x.com/bryanzurix"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-circle-btn"
+                  aria-label="X (Twitter)"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="mailto:bryanzurixwhyte@gmail.com"
+                  class="social-circle-btn"
+                  aria-label="Email"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </a>
+              </div>
+
+              <!-- Lime Green Angle Accent -->
+              <div class="lime-chevron-accent" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M22 2L4 12L22 22"
+                    stroke="#C3DF22"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
             </div>
           </div>
         </div>
 
-      </div>
+        <!-- Divider -->
+        <div class="footer-divider"></div>
 
-      <!-- Divider -->
-      <div class="footer-divider"></div>
-
-      <!-- Sub-Footer -->
-      <div class="sub-footer">
-        <div class="sub-footer-left">
-          <strong>Bryan Agbai</strong> · Developer · Designer · Product Builder
-        </div>
-        <div class="sub-footer-right">
-          Build today. Better tomorrow.
+        <!-- Sub-Footer -->
+        <div class="sub-footer">
+          <div class="sub-footer-left">
+            <strong>Bryan Agbai</strong> · Developer · Designer · Product
+            Builder
+          </div>
+          <div class="sub-footer-right">Build today. Better tomorrow.</div>
         </div>
       </div>
+    </footer>
 
-    </div>
-  </footer>
-
-  <!-- Main JavaScript -->
-  <script src="script.js"></script>
-</body>
-
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+  </body>
 </html>
