@@ -243,6 +243,41 @@ ul {
   border-color: #1E293B;
 }
 
+/* Recent Builds */
+.recent-builds-section {
+  background-color: var(--bg-light);
+  color: var(--text-light-primary);
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.recent-builds-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.recent-build-card {
+  padding: 24px;
+}
+
+.recent-build-preview {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  margin-bottom: 22px;
+}
+
+.recent-build-info .project-title {
+  font-size: 1.5rem;
+}
+
+.recent-build-info .project-desc {
+  margin-bottom: 20px;
+}
+
 .social-circle-btn {
   display: inline-flex;
   align-items: center;
@@ -1410,6 +1445,15 @@ ul {
   
   .project-card-secondary {
     padding: 24px 20px;
+  }
+
+  .recent-builds-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .recent-build-card {
+    padding: 20px;
   }
   
   .process-pipeline {
