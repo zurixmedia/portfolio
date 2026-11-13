@@ -1,3 +1,15 @@
+param([string[]]$Files)
+
+Add-Type -AssemblyName System.Runtime.WindowsRuntime
+$asTaskGeneric = [System.WindowsRuntimeSystemExtensions].GetMethods() | ? { $_.Name -eq 'AsTask' -and $_.GetParameters().Count -eq 1 -and $_.GetParameters()[0].ParameterType.Name -eq 'IAsyncOperation`1' }
+
+function Await($op, $type) {
+    $m = $asTaskGeneric.MakeGenericMethod($type)
+    $t = $m.Invoke($null, @($op))
+    $t.Wait()
+    return $t.Result
+}
+
 [Windows.Globalization.Language, Windows.Foundation, ContentType = WindowsRuntime] | Out-Null
 [Windows.Media.Ocr.OcrEngine, Windows.Foundation, ContentType = WindowsRuntime] | Out-Null
 [Windows.Graphics.Imaging.BitmapDecoder, Windows.Foundation, ContentType = WindowsRuntime] | Out-Null
@@ -5,29 +17,18 @@
 
 function Run-Ocr($filePath) {
     Write-Output "=== OCR FOR: $filePath ==="
-    $file = [Windows.Storage.StorageFile]::GetFileFromPathAsync($filePath).GetAwaiter().GetResult()
-    $stream = $file.OpenAsync([Windows.Storage.FileAccessMode]::Read).GetAwaiter().GetResult()
-    $decoder = [Windows.Graphics.Imaging.BitmapDecoder]::CreateAsync($stream).GetAwaiter().GetResult()
-    $bitmap = $decoder.GetSoftwareBitmapAsync().GetAwaiter().GetResult()
-    $lang = [Windows.Globalization.Language]::new("en-US")
-    $engine = [Windows.Media.Ocr.OcrEngine]::TryCreateFromLanguage($lang)
-    if ($null -eq $engine) {
-        $engine = [Windows.Media.Ocr.OcrEngine]::TryCreateFromUserProfileLanguages()
-    }
-    $ocrResult = $engine.RecognizeAsync($bitmap).GetAwaiter().GetResult()
+    $file = Await ([Windows.Storage.StorageFile]::GetFileFromPathAsync($filePath)) ([Windows.Storage.StorageFile])
+    $stream = Await ($file.OpenAsync([Windows.Storage.FileAccessMode]::Read)) ([Windows.Storage.Streams.IRandomAccessStream])
+    $decoder = Await ([Windows.Graphics.Imaging.BitmapDecoder]::CreateAsync($stream)) ([Windows.Graphics.Imaging.BitmapDecoder])
+    $bitmap = Await ($decoder.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap])
+    $engine = [Windows.Media.Ocr.OcrEngine]::TryCreateFromUserProfileLanguages()
+    $ocrResult = Await ($engine.RecognizeAsync($bitmap)) ([Windows.Media.Ocr.OcrResult])
     foreach ($line in $ocrResult.Lines) {
-        Write-Output $line.Text
+        Write-Output ("[{0:0},{1:0} {2:0}x{3:0}] {4}" -f $line.BoundingRect.X, $line.BoundingRect.Y, $line.BoundingRect.Width, $line.BoundingRect.Height, $line.Text)
     }
 }
 
-$files = @(
-    (Resolve-Path 'ref_sec1_header_hero.png').Path,
-    (Resolve-Path 'ref_sec2_about.png').Path,
-    (Resolve-Path 'ref_sec3_projects.png').Path,
-    (Resolve-Path 'ref_sec4_process.png').Path,
-    (Resolve-Path 'ref_sec5_footer.png').Path
-)
-
-foreach ($f in $files) {
-    Run-Ocr $f
+foreach ($f in $Files) {
+    $resolved = (Resolve-Path $f).Path
+    Run-Ocr $resolved
 }
