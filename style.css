@@ -915,7 +915,14 @@ ul {
   align-items: center;
   justify-content: center;
   background-color: transparent;
-  transition: transform var(--transition-smooth);
+  transition: all var(--transition-smooth);
+}
+
+.process-step-item:hover .step-circle-node {
+  background-color: var(--accent-lime-alt);
+  border-color: var(--accent-lime-alt);
+  box-shadow: 0 0 25px rgba(207, 224, 18, 0.45);
+  transform: translateY(-4px) scale(1.05);
 }
 
 .node-num {
@@ -923,13 +930,7 @@ ul {
   font-weight: 700;
   font-size: 0.8rem;
   color: var(--text-dark);
-}
-
-/* Step 3 Highlight */
-.step-circle-node.node-lime {
-  background-color: var(--accent-lime-alt);
-  border-color: var(--accent-lime-alt);
-  box-shadow: 0 0 25px rgba(207, 224, 18, 0.45);
+  transition: color var(--transition-fast);
 }
 
 .step-title {
@@ -1074,43 +1075,32 @@ ul {
   border-radius: 18px;
   padding: 1.5rem 1.75rem;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-  flex-wrap: wrap;
-}
-
-.footer-cta-text-side {
-  display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 1rem;
+  align-items: flex-start;
 }
 
-.footer-cta-text-side .tech-comment {
+.footer-cta-box .tech-comment {
   margin-bottom: 0;
-  font-size: 0.8rem;
-}
-
-.footer-cta-sub {
-  font-family: var(--font-mono);
-  font-size: 1.15rem;
-  font-weight: 800;
-  color: var(--text-light);
-  letter-spacing: 0.04em;
+  font-size: 0.82rem;
 }
 
 .btn-footer-talk {
-  padding: 0.75rem 1.6rem;
+  padding: 0.75rem 1.75rem;
   font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  font-family: var(--font-mono);
+  font-weight: 700;
 }
 
-/* Social Strip */
+/* Social Strip (in right column under skills) */
 .footer-social-strip {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  padding: 0.25rem 0.5rem;
+  gap: 0.85rem 1.25rem;
+  padding: 0.5rem 0 0;
+  margin-top: 0.5rem;
 }
 
 .social-text-link {
