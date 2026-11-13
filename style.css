@@ -621,7 +621,7 @@ ul {
 
 /* ==========================================================================
    SECTION 2: SELECTED WORK (WARM TAN #FAE7DA)
-   Reference-exact split-layout cards: Proxi & Laureate's Smile Care
+   Pixel-perfect recreation of reference card designs: Proxi & Laureate's Smile Care
    ========================================================================== */
 .section-projects {
   background-color: var(--bg-tan);
@@ -632,246 +632,353 @@ ul {
 /* ── Section Header ───────────────────────────────────────────────────────── */
 .projects-header-row {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1.25rem;
-  margin-bottom: 2.75rem;
+  margin-bottom: 1.5rem;
 }
 
 .projects-title-left {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   flex-wrap: wrap;
   gap: 0.75rem 1.1rem;
 }
 
 .proj-badge-index {
   font-family: var(--font-mono);
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--text-dark);
   letter-spacing: 0.05em;
 }
 
 .proj-section-title {
-  font-size: clamp(2rem, 3.6vw, 3.2rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4.4rem);
+  font-weight: 900;
+  letter-spacing: 0.02em;
   color: var(--text-dark);
   text-transform: uppercase;
-  line-height: 1;
-}
-
-.proj-year-pill {
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  font-weight: 700;
-  background: rgba(0, 0, 0, 0.08);
-  padding: 0.35rem 0.95rem;
-  border-radius: 9999px;
-  color: var(--text-dark);
-  letter-spacing: 0.03em;
+  line-height: 0.95;
 }
 
 .proj-comment {
   font-family: var(--font-mono);
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   font-weight: 700;
   color: #7A7265;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+.proj-header-divider {
+  margin: 1.25rem 0 2.75rem 0;
 }
 
 /* ── Cards Row ────────────────────────────────────────────────────────────── */
 .proj-cards-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+  gap: 2.25rem;
   align-items: stretch;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1080px) {
   .proj-cards-row {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 2.25rem;
   }
 }
 
-/* ── Individual Card ─────────────────────────────────────────────────────── */
+/* ── Individual Card Container ────────────────────────────────────────────── */
 .proj-card {
-  border-radius: 26px;
-  overflow: hidden;
+  position: relative;
+  border-radius: 28px;
+  border: 2px solid #000000;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
   display: flex;
-  flex-direction: column;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  min-height: 540px;
+  overflow: hidden;
   transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
 }
 
 .proj-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
 }
 
-/* Top colour banner */
-.proj-card__banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.85rem 1.4rem;
+/* ── Proxi Card Theme (Lime Background) ──────────────────────────────────── */
+.proj-card--proxi {
+  background-color: #9EF48B;
 }
 
-.proj-card__banner--lime {
-  background-color: var(--tag-proxi);
-  /* #9EF48B */
+/* ── Laureate Card Theme (Light Blue Grid Background) ─────────────────────── */
+.proj-card--laureate {
+  background-color: #D7E0FC;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 55px 55px;
 }
 
-.proj-card__banner--lavender {
-  background-color: var(--tag-laureate);
-  /* #D7E0FC */
-}
-
-.proj-card__name {
-  font-family: var(--font-sans);
-  font-weight: 800;
-  font-size: 0.95rem;
-  letter-spacing: 0.06em;
-  color: var(--text-dark);
-  text-transform: uppercase;
-}
-
-.proj-card__code {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: rgba(0, 0, 0, 0.6);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-/* Inner card: white rounded container */
-.proj-card__inner {
-  background-color: #E3E9EB;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  padding: 1.75rem 1.75rem 0 1.75rem;
-  border-bottom-left-radius: 26px;
-  border-bottom-right-radius: 26px;
+/* ── Card Left Info Content ──────────────────────────────────────────────── */
+.proj-card__info {
   position: relative;
-  overflow: hidden;
-}
-
-/* Left/Top text area */
-.proj-card__text-col {
+  z-index: 2;
+  width: 54%;
+  padding: 2.75rem 1.75rem 2.5rem 2.25rem;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  margin-bottom: 1.5rem;
-  z-index: 2;
 }
 
-.proj-card__heading {
-  font-size: clamp(1.25rem, 2vw, 1.6rem);
-  font-weight: 800;
-  line-height: 1.25;
+.proj-card__badge-date {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.75);
+  letter-spacing: 0.08em;
+  margin-bottom: 1.1rem;
+}
+
+.proj-card__title {
+  font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.4rem, 4.2vw, 3.6rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: 0.02em;
   color: var(--text-dark);
-  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
 }
 
-.proj-card__sub {
-  font-size: 0.92rem;
-  line-height: 1.55;
-  color: #333333;
+.proj-card__desc {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin-bottom: 1.4rem;
+  max-width: 90%;
 }
 
-.proj-card__btn {
+.proj-card__divider {
+  width: 80%;
+  height: 2px;
+  background: repeating-linear-gradient(90deg,
+      #000000 0,
+      #000000 8px,
+      transparent 8px,
+      transparent 12px);
+  margin-bottom: 1.5rem;
+}
+
+.proj-card__meta {
+  margin-bottom: 2rem;
+}
+
+.proj-card__meta-label {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 0.65rem;
+  text-transform: uppercase;
+}
+
+.proj-card__meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.proj-card__meta-list li {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  line-height: 1.45;
+}
+
+.proj-card__role-text p {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+/* ── Pill Action Buttons (View Project) ──────────────────────────────────── */
+.proj-card__pill-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.55rem 1.15rem;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.5rem;
   background-color: #E8E8E8;
   color: var(--text-dark);
-  border: 1px solid rgba(0, 0, 0, 0.15);
+  border: 1.5px solid #000000;
   border-radius: 9999px;
-  font-family: var(--font-sans);
-  font-weight: 700;
-  font-size: 0.72rem;
-  letter-spacing: 0.05em;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   transition: all var(--transition-fast);
-  align-self: flex-start;
-  margin-top: 0.25rem;
+  width: fit-content;
+  margin-top: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-.proj-card__btn:hover {
-  background-color: var(--text-dark);
+.proj-card__pill-btn:hover {
+  background-color: #000000;
   color: #FFFFFF;
-  border-color: var(--text-dark);
   transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
 }
 
-.proj-card__btn svg {
+.proj-card__pill-btn svg {
   transition: transform var(--transition-fast);
 }
 
-.proj-card__btn:hover svg {
-  transform: translateX(3px);
+.proj-card__pill-btn:hover svg {
+  transform: translate(2px, -2px);
 }
 
-/* Mockup preview area at bottom of card */
-.proj-card__img-col {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
+.proj-card__pill-btn--top-right {
+  position: absolute;
+  top: 1.75rem;
+  right: 1.75rem;
+  z-index: 5;
+  background-color: #FCFCFC;
+}
+
+/* ── Card Visual Side (Mockups) ───────────────────────────────────────────── */
+.proj-card__visual {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 52%;
+  pointer-events: none;
   overflow: hidden;
-  margin-top: auto;
-  border-radius: 16px 16px 0 0;
-  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
-  background-color: #FFFFFF;
 }
 
-.proj-card__img-col--phone {
-  padding-top: 1rem;
+/* Proxi Phone Mockup Placement */
+.proj-card__visual--proxi {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
 }
 
-.proj-card__img-col--phone .proj-card__mockup-img {
-  width: 78%;
-  max-width: 320px;
+.mockup-proxi-phone {
+  position: absolute;
+  right: -5%;
+  bottom: -4%;
+  width: 105%;
+  max-width: 440px;
   height: auto;
-  display: block;
-  border-radius: 16px 16px 0 0;
-  object-fit: cover;
-  object-position: top;
+  transform: rotate(-1.5deg);
+  filter: drop-shadow(-10px 15px 30px rgba(0, 0, 0, 0.2));
 }
 
-.proj-card__img-col--desktop {
-  padding-top: 0.5rem;
+/* Laureate Mockup Group (Tablet + Phone) */
+.proj-card__visual--laureate {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
 }
 
-.proj-card__img-col--desktop .proj-card__mockup-img {
+.mockup-laureate-group {
+  position: absolute;
+  right: 2%;
+  bottom: 3%;
   width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 12px 12px 0 0;
-  object-fit: cover;
-  object-position: top;
+  height: 90%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
 }
 
-/* Mobile: stack the inner grid vertically */
-@media (max-width: 600px) {
-  .proj-card__inner {
-    grid-template-columns: 1fr;
+.mockup-laureate-desktop {
+  position: absolute;
+  right: -3%;
+  bottom: 8%;
+  width: 86%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.18));
+}
+
+.mockup-laureate-phone {
+  position: absolute;
+  right: 50%;
+  bottom: -2%;
+  width: 45%;
+  max-width: 200px;
+  height: auto;
+  z-index: 2;
+  filter: drop-shadow(-10px 15px 25px rgba(0, 0, 0, 0.25));
+}
+
+/* ── Mobile Responsive Overrides ──────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .proj-card {
+    flex-direction: column;
+    min-height: auto;
+    border-radius: 22px;
   }
 
-  .proj-card__img-col {
-    min-height: 180px;
+  .proj-card__info {
+    width: 100%;
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
   }
 
-  .proj-card__mockup--phone,
-  .proj-card__mockup--desktop {
-    max-width: 100%;
+  .proj-card__pill-btn--top-right {
+    position: static;
+    margin-bottom: 1.25rem;
+    align-self: flex-start;
+  }
+
+  .proj-card__visual {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    margin-top: 1rem;
+  }
+
+  .mockup-proxi-phone {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 90%;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .mockup-laureate-group {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 100%;
+  }
+
+  .mockup-laureate-desktop {
+    width: 85%;
+    right: 5%;
+    bottom: 5%;
+  }
+
+  .mockup-laureate-phone {
+    width: 48%;
+    right: 48%;
+    bottom: 0;
   }
 }
 
