@@ -1,5 +1,3 @@
-param([string[]]$Files)
-
 Add-Type -AssemblyName System.Runtime.WindowsRuntime
 $asTaskGeneric = [System.WindowsRuntimeSystemExtensions].GetMethods() | ? { $_.Name -eq 'AsTask' -and $_.GetParameters().Count -eq 1 -and $_.GetParameters()[0].ParameterType.Name -eq 'IAsyncOperation`1' }
 
@@ -28,7 +26,9 @@ function Run-Ocr($filePath) {
     }
 }
 
-foreach ($f in $Files) {
-    $resolved = (Resolve-Path $f).Path
-    Run-Ocr $resolved
+foreach ($f in $args) {
+    if ($f) {
+        $resolved = (Resolve-Path $f).Path
+        Run-Ocr $resolved
+    }
 }
