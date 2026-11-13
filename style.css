@@ -725,6 +725,147 @@ ul {
   background-size: 55px 55px;
 }
 
+/* ── In Progress Card Theme (Mysterious Dark Background) ──────────────────── */
+.proj-card--wip {
+  aspect-ratio: unset;
+  margin-top: 2.25rem;
+  width: 100%;
+  min-height: 290px;
+  background-color: #0E0F12;
+  background-image:
+    radial-gradient(ellipse 65% 55% at 50% 50%, rgba(158, 244, 139, 0.12) 0%, transparent 75%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 45px 45px, 45px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 2rem;
+  border: 2px solid #000000;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.wip-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 620px;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.wip-card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #9EF48B;
+  text-transform: uppercase;
+  margin-bottom: 0.85rem;
+  padding: 0.35rem 0.85rem;
+  background: rgba(158, 244, 139, 0.08);
+  border: 1px solid rgba(158, 244, 139, 0.25);
+  border-radius: 999px;
+}
+
+.wip-pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #9EF48B;
+  box-shadow: 0 0 8px #9EF48B;
+  animation: wip-glow 1.8s infinite ease-in-out;
+}
+
+@keyframes wip-glow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 8px #9EF48B;
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.8);
+    box-shadow: 0 0 2px #9EF48B;
+  }
+}
+
+.wip-card__title {
+  font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  margin-bottom: 0.85rem;
+  line-height: 1;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.wip-card__desc {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #A0A5B5;
+  line-height: 1.55;
+  max-width: 480px;
+  margin: 0 auto 1.5rem;
+}
+
+.wip-card__actions {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.wip-card__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.75rem 1.85rem;
+  background-color: #9EF48B;
+  color: #000000;
+  border: 2px solid #000000;
+  border-radius: 14px;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(158, 244, 139, 0.3);
+  transition: all var(--transition-fast);
+}
+
+.wip-card__btn:hover {
+  background-color: #FFFFFF;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(158, 244, 139, 0.45);
+}
+
+.wip-card__btn svg {
+  transition: transform var(--transition-fast);
+}
+
+.wip-card__btn:hover svg {
+  transform: translateY(2px);
+}
+
+.wip-card__hint {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #6C7280;
+  letter-spacing: 0.04em;
+}
+
 /* ── Card Left Info Content ──────────────────────────────────────────────── */
 .proj-card__info {
   position: relative;
@@ -1048,6 +1189,28 @@ ul {
     height: auto;
     z-index: 2;
     filter: drop-shadow(-6px 10px 20px rgba(0, 0, 0, 0.22));
+  }
+
+  /* In Progress Card Mobile */
+  .proj-card--wip {
+    margin-top: 1.5rem;
+    padding: 2.5rem 1.25rem 2.25rem;
+    min-height: auto;
+    border-radius: 22px;
+  }
+
+  .wip-card__title {
+    font-size: 2rem;
+  }
+
+  .wip-card__desc {
+    font-size: 0.78rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .wip-card__btn {
+    padding: 0.7rem 1.4rem;
+    font-size: 0.78rem;
   }
 }
 
