@@ -699,8 +699,8 @@ ul {
   border: 2px solid #000000;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
   display: flex;
+  width: 100%;
   aspect-ratio: 889 / 588;
-  min-height: 520px;
   overflow: hidden;
   transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
 }
@@ -730,7 +730,7 @@ ul {
   position: relative;
   z-index: 2;
   width: 50%;
-  padding: 2.25rem 1.5rem 2rem 2.25rem;
+  padding: 1.5rem 1rem 1.5rem 1.75rem;
   display: flex;
   flex-direction: column;
 }
@@ -746,22 +746,22 @@ ul {
 
 .proj-card__title {
   font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(1.85rem, 2.7vw, 2.45rem);
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
   font-weight: 900;
   line-height: 0.95;
   letter-spacing: 0.02em;
   color: var(--text-dark);
   text-transform: uppercase;
-  margin-bottom: 1.15rem;
+  margin-bottom: 0.75rem;
 }
 
 .proj-card__desc {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  line-height: 1.5;
+  line-height: 1.45;
   color: #121212;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.75rem;
   max-width: 90%;
 }
 
@@ -773,11 +773,11 @@ ul {
   #000000 10px,
   transparent 10px,
   transparent 15px);
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.75rem;
 }
 
 .proj-card__meta {
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .proj-card__meta-label {
