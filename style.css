@@ -34,6 +34,7 @@
   /* Typography */
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', "Courier New", monospace;
+  --font-display: 'Bebas Neue Bold', 'Bebas Neue', Impact, 'Plus Jakarta Sans', sans-serif;
 
   /* Transitions */
   --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -655,10 +656,10 @@ ul {
 }
 
 .proj-section-title {
-  font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(2.5rem, 5vw, 4.4rem);
-  font-weight: 900;
-  letter-spacing: 0.02em;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
   color: var(--text-dark);
   text-transform: uppercase;
   line-height: 0.95;
@@ -797,10 +798,10 @@ ul {
 }
 
 .wip-card__title {
-  font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(2.2rem, 4vw, 3.4rem);
-  font-weight: 900;
-  letter-spacing: 0.04em;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
   color: #FFFFFF;
   text-transform: uppercase;
   margin-bottom: 0.85rem;
@@ -886,11 +887,11 @@ ul {
 }
 
 .proj-card__title {
-  font-family: 'Impact', 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(1.5rem, 2.2vw, 2rem);
-  font-weight: 900;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 2.5vw, 2.3rem);
+  font-weight: 700;
   line-height: 0.95;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   color: var(--text-dark);
   text-transform: uppercase;
   margin-bottom: 0.75rem;
@@ -1723,6 +1724,6 @@ ul {
   }
 
   .proj-section-title {
-    font-size: 1.6rem;
+    font-size: 2.2rem;
   }
 }
