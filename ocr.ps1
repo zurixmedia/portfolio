@@ -29,3 +29,4 @@ function Run-Ocr($filePath) {
 foreach ($f in $args) {
     if ($f) { Run-Ocr (Resolve-Path $f).Path }
 }
+

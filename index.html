@@ -206,109 +206,110 @@
     <!-- ==================== SECTION 2: SELECTED WORK (#FAE7DA) ==================== -->
     <section class="section section-projects" id="projects">
       <div class="container">
-        <!-- Section Header -->
+
+        <!-- Section Header Row -->
         <div class="projects-header-row">
           <div class="projects-title-left">
-            <span class="badge-index">( 02 )</span>
-            <h2 class="section-heading-dark">SELECTED WORK</h2>
-            <span class="projects-year-badge">2024 — 2026</span>
+            <span class="proj-badge-index">( 02 )</span>
+            <h2 class="proj-section-title">SELECTED WORK</h2>
+            <span class="proj-year-pill">2024 — 2026</span>
           </div>
           <div class="projects-header-right">
-            <span class="tech-comment-dark">// FEATURED CASE STUDIES</span>
+            <span class="proj-comment">// SCROLL SIDEWAYS</span>
           </div>
         </div>
 
-        <!-- Selected Projects Grid: Proxi & Laureate's Smile Care ONLY -->
-        <div class="projects-cards-grid">
-          <!-- CARD 1: PROXI -->
-          <article class="project-showcase-card card-proxi">
-            <div class="card-accent-banner banner-lime">
-              <span class="card-brand-badge">PROXI</span>
-              <span class="card-brand-sub">PR9X1</span>
+        <!-- Two Project Cards Side by Side -->
+        <div class="proj-cards-row">
+
+          <!-- ── CARD 1: PROXI ─────────────────────────────────────────── -->
+          <article class="proj-card proj-card--proxi">
+            <!-- Coloured top banner -->
+            <div class="proj-card__banner proj-card__banner--lime">
+              <span class="proj-card__name">PROXI</span>
+              <span class="proj-card__code">PR9X1</span>
             </div>
 
-            <div class="card-body-content">
-              <div class="project-info-top">
-                <h3 class="project-headline">Trusted professionals, right when you need them.</h3>
-                <p class="project-description">
-                  A marketplace connecting customers to verified local artisans with transparent pricing and real-time booking.
-                </p>
-              </div>
+            <!-- Inner card: white/light rounded rect -->
+            <div class="proj-card__inner">
+              <!-- Left column: text -->
+              <div class="proj-card__text-col">
+                <p class="proj-card__desc">A marketplace connecting customers<br>to verified local artisans.</p>
 
-              <!-- Project Preview Visual Mockup -->
-              <div class="project-visual-frame">
-                <img src="public/images/projects/proxi/proxi-hero.png" alt="Proxi App Preview" class="project-img-preview" />
-              </div>
+                <div class="proj-card__what">
+                  <span class="proj-card__what-label">WHAT I DID</span>
+                  <ul class="proj-card__list">
+                    <li>• Researched the problem</li>
+                    <li>• Interviewed users &amp; artisans</li>
+                    <li>• Designed the product</li>
+                    <li>• Built the MVP</li>
+                    <li>• Developed core features</li>
+                  </ul>
+                </div>
 
-              <!-- What I Did List -->
-              <div class="project-role-list">
-                <span class="role-list-heading">WHAT I DID</span>
-                <ul class="role-checklist">
-                  <li>• Researched the problem</li>
-                  <li>• Interviewed users &amp; artisans</li>
-                  <li>• Designed the product</li>
-                  <li>• Built the MVP</li>
-                  <li>• Developed core features</li>
-                </ul>
-              </div>
-
-              <!-- Card Action Button -->
-              <div class="project-card-actions">
-                <a href="proxi.html" class="btn-view-project">
-                  <span>VIEW CASE STUDY</span>
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <a href="proxi.html" class="proj-card__btn">
+                  VIEW PROJECT
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                 </a>
+              </div>
+
+              <!-- Right column: mockup image -->
+              <div class="proj-card__img-col">
+                <div class="proj-card__mockup proj-card__mockup--phone">
+                  <img src="public/images/projects/proxi/proxi-hero.png"
+                       alt="Proxi App mockup" loading="lazy" />
+                </div>
+                <p class="proj-card__tag-line">Trusted<br>professionals,<br>right when you<br>need them.</p>
               </div>
             </div>
           </article>
 
-          <!-- CARD 2: LAUREATE'S SMILE CARE -->
-          <article class="project-showcase-card card-laureate">
-            <div class="card-accent-banner banner-lavender">
-              <span class="card-brand-badge">LAUREATE'S SMILE CARE</span>
-              <span class="card-brand-sub">DENTAL CLINIC</span>
+          <!-- ── CARD 2: LAUREATE'S SMILE CARE ───────────────────────── -->
+          <article class="proj-card proj-card--laureate">
+            <!-- Coloured top banner -->
+            <div class="proj-card__banner proj-card__banner--lavender">
+              <span class="proj-card__name">LAUREATE'S SMILE CARE</span>
+              <span class="proj-card__code">DENTAL CLINIC</span>
             </div>
 
-            <div class="card-body-content">
-              <div class="project-info-top">
-                <h3 class="project-headline">Complete smile care solutions for everyone.</h3>
-                <p class="project-description">
-                  Providing expert dental services, seamless online appointment bookings, and comprehensive oral care to keep you smiling brighter every day.
-                </p>
-              </div>
+            <!-- Inner card: white/light rounded rect -->
+            <div class="proj-card__inner">
+              <!-- Left column: text -->
+              <div class="proj-card__text-col">
+                <p class="proj-card__desc">Complete smile care solutions<br>for everyone providing expert,<br>dental services to keep you<br>smiling brighter every day</p>
 
-              <!-- Project Preview Visual Mockup -->
-              <div class="project-visual-frame">
-                <img src="public/images/projects/laureates-smile-care/laureates-hero.png" alt="Laureate's Smile Care Preview" class="project-img-preview" />
-              </div>
+                <div class="proj-card__what">
+                  <span class="proj-card__what-label">MY ROLE</span>
+                  <ul class="proj-card__list">
+                    <li>• Product Builder</li>
+                    <li>• Developer</li>
+                  </ul>
+                </div>
 
-              <!-- My Role List -->
-              <div class="project-role-list">
-                <span class="role-list-heading">MY ROLE</span>
-                <ul class="role-checklist">
-                  <li>• Product Builder</li>
-                  <li>• Full-Stack Developer</li>
-                  <li>• UI/UX Design &amp; Architecture</li>
-                  <li>• Performance Optimization</li>
-                </ul>
-              </div>
-
-              <!-- Card Action Button -->
-              <div class="project-card-actions">
-                <a href="laureates-smile-care.html" class="btn-view-project">
-                  <span>VIEW CASE STUDY</span>
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <a href="laureates-smile-care.html" class="proj-card__btn">
+                  VIEW PROJECT
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                 </a>
               </div>
+
+              <!-- Right column: mockup image -->
+              <div class="proj-card__img-col">
+                <div class="proj-card__mockup proj-card__mockup--desktop">
+                  <img src="public/images/projects/laureates-smile-care/laureates-hero.png"
+                       alt="Laureate's Smile Care website mockup" loading="lazy" />
+                </div>
+                <p class="proj-card__appt-btn">Get An Appointment</p>
+              </div>
             </div>
           </article>
-        </div>
+
+        </div><!-- /proj-cards-row -->
       </div>
     </section>
 

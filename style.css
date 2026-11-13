@@ -89,26 +89,26 @@ ul {
 /* Container */
 .container {
   width: 100%;
-  max-width: 1380px;
+  max-width: 1300px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 1.75rem;
 }
 
 @media (max-width: 768px) {
   .container {
-    padding: 0 1.25rem;
+    padding: 0 1rem;
   }
 }
 
 /* Sections */
 .section {
-  padding: 6.5rem 0;
+  padding: 5rem 0;
   position: relative;
 }
 
 @media (max-width: 768px) {
   .section {
-    padding: 4.5rem 0;
+    padding: 3.5rem 0;
   }
 }
 
@@ -372,7 +372,7 @@ ul {
 }
 
 .headline-text {
-  font-size: clamp(2.6rem, 5.2vw, 4.8rem);
+  font-size: clamp(2rem, 4.2vw, 3.9rem);
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -384,11 +384,11 @@ ul {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: clamp(2rem, 4vw, 3.8rem);
+  font-size: clamp(1.6rem, 3.2vw, 3.1rem);
   font-weight: 800;
   line-height: 1;
-  padding: 0.15em 0.45em;
-  border-radius: 12px;
+  padding: 0.12em 0.4em;
+  border-radius: 10px;
   text-transform: uppercase;
   letter-spacing: -0.01em;
 }
@@ -410,24 +410,24 @@ ul {
 
 /* Exploring Wrap & Pills */
 .hero-exploring-wrap {
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 .exploring-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 0.5rem;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
 }
 
 .pill-focus {
   display: inline-block;
   background-color: var(--pill-cyan);
   color: #FFFFFF;
-  font-size: 0.95rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  padding: 0.55rem 1.25rem;
-  border-radius: 13px;
+  padding: 0.42rem 0.95rem;
+  border-radius: 10px;
   letter-spacing: 0.02em;
 }
 
@@ -455,7 +455,7 @@ ul {
 
 .profile-card-frame {
   width: 100%;
-  max-width: 440px;
+  max-width: 380px;
   border-radius: 20px;
   border: 2px solid var(--border-cream);
   overflow: hidden;
@@ -529,7 +529,7 @@ ul {
 }
 
 .section-heading-dark {
-  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--text-dark);
@@ -549,14 +549,14 @@ ul {
 }
 
 .discipline-title {
-  font-size: 1.65rem;
+  font-size: 1.3rem;
   font-weight: 800;
   letter-spacing: 0.02em;
   color: var(--text-dark);
 }
 
 .discipline-desc {
-  font-size: 1.05rem;
+  font-size: 0.92rem;
   line-height: 1.6;
   color: #333333;
 }
@@ -624,197 +624,307 @@ ul {
 
 /* ==========================================================================
    SECTION 2: SELECTED WORK (WARM TAN #FAE7DA)
-   Strictly 2 projects: Proxi & Laureate's Smile Care
+   Reference-exact split-layout cards: Proxi & Laureate's Smile Care
    ========================================================================== */
 .section-projects {
   background-color: var(--bg-tan);
   color: var(--text-dark);
+  padding: 4rem 0 5rem;
 }
 
+/* ── Section Header ───────────────────────────────────────────────────────── */
 .projects-header-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 1.5rem;
-  margin-bottom: 3.5rem;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
 }
 
 .projects-title-left {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 1rem 1.5rem;
+  gap: 0.75rem 1.1rem;
 }
 
-.projects-year-badge {
+.proj-badge-index {
   font-family: var(--font-mono);
   font-size: 0.95rem;
   font-weight: 700;
-  background: rgba(0, 0, 0, 0.08);
-  padding: 0.35rem 0.85rem;
-  border-radius: 9999px;
   color: var(--text-dark);
+  letter-spacing: 0.04em;
+  opacity: 0.75;
 }
 
-.projects-cards-grid {
+.proj-section-title {
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.proj-year-pill {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: rgba(0, 0, 0, 0.09);
+  padding: 0.3rem 0.85rem;
+  border-radius: 9999px;
+  color: var(--text-dark);
+  letter-spacing: 0.03em;
+}
+
+.proj-comment {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.45);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── Cards Row ────────────────────────────────────────────────────────────── */
+.proj-cards-row {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2.5rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
 }
 
 @media (max-width: 1024px) {
-  .projects-cards-grid {
+  .proj-cards-row {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 }
 
-.project-showcase-card {
-  background-color: var(--bg-offwhite-card);
-  border-radius: 30px;
+/* ── Individual Card ─────────────────────────────────────────────────────── */
+.proj-card {
+  border-radius: 24px;
   overflow: hidden;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
   display: flex;
   flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
 }
 
-.project-showcase-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+.proj-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
 }
 
-/* Card Accent Banners */
-.card-accent-banner {
-  padding: 1rem 2rem;
+/* Top colour banner */
+.proj-card__banner {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding: 0.75rem 1.25rem;
 }
 
-.banner-lime {
+.proj-card__banner--lime {
   background-color: var(--tag-proxi);
+  /* #9EF48B */
 }
 
-.banner-lavender {
+.proj-card__banner--lavender {
   background-color: var(--tag-laureate);
+  /* #D7E0FC */
 }
 
-.card-brand-badge {
+.proj-card__name {
   font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: 0.05em;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
   color: var(--text-dark);
 }
 
-.card-brand-sub {
+.proj-card__code {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 700;
-  opacity: 0.7;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.55);
+  letter-spacing: 0.05em;
 }
 
-/* Card Body Content */
-.card-body-content {
-  padding: 2.2rem 2.2rem 2.5rem;
-  display: flex;
-  flex-direction: column;
+/* White inner rect (the rounded card body) */
+.proj-card__inner {
+  background-color: #FFFFFF;
+  margin: 0.4rem;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  overflow: hidden;
   flex: 1;
 }
 
-.project-headline {
-  font-size: 1.45rem;
-  font-weight: 800;
-  line-height: 1.3;
-  margin-bottom: 0.75rem;
+/* Left text column */
+.proj-card__text-col {
+  padding: 1.4rem 1.25rem 1.4rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.proj-card__desc {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
   color: var(--text-dark);
 }
 
-.project-description {
-  font-size: 0.98rem;
-  line-height: 1.6;
-  color: #444444;
-  margin-bottom: 1.75rem;
-}
-
-/* Project Visual Frame */
-.project-visual-frame {
-  border-radius: 16px;
-  overflow: hidden;
-  background: #FFFFFF;
-  margin-bottom: 1.75rem;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-  aspect-ratio: 16 / 10;
-}
-
-.project-img-preview {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform var(--transition-smooth);
-}
-
-.project-showcase-card:hover .project-img-preview {
-  transform: scale(1.03);
-}
-
-/* What I Did List */
-.project-role-list {
-  margin-bottom: 2rem;
-}
-
-.role-list-heading {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--text-dark);
-  letter-spacing: 0.08em;
-  margin-bottom: 0.75rem;
-}
-
-.role-checklist {
+.proj-card__what {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
+  flex: 1;
 }
 
-.role-checklist li {
-  font-size: 0.92rem;
-  color: #333333;
+.proj-card__what-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: rgba(0, 0, 0, 0.5);
+  text-transform: uppercase;
 }
 
-/* Card View Button */
-.project-card-actions {
+.proj-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.proj-card__list li {
+  font-size: 0.75rem;
+  color: #444;
+  line-height: 1.4;
+}
+
+.proj-card__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  background-color: #E8E8E8;
+  color: var(--text-dark);
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all var(--transition-fast);
+  align-self: flex-start;
   margin-top: auto;
 }
 
-.btn-view-project {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.85rem 1.8rem;
+.proj-card__btn:hover {
   background-color: var(--text-dark);
-  color: #FFFFFF;
-  border-radius: 9999px;
-  font-weight: 700;
-  font-size: 0.9rem;
-  letter-spacing: 0.04em;
-  transition: all var(--transition-fast);
-}
-
-.btn-view-project:hover {
-  background-color: #000000;
+  color: #fff;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-.btn-view-project svg {
+.proj-card__btn svg {
   transition: transform var(--transition-fast);
 }
 
-.btn-view-project:hover svg {
-  transform: translateX(4px);
+.proj-card__btn:hover svg {
+  transform: translateX(3px);
+}
+
+/* Right image column */
+.proj-card__img-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+  min-height: 260px;
+  background: linear-gradient(160deg, #f8f8f8, #efefef);
+  padding: 0.75rem 0.75rem 0;
+}
+
+/* Phone mockup for Proxi */
+.proj-card__mockup--phone {
+  width: 90%;
+  max-width: 220px;
+  border-radius: 18px 18px 0 0;
+  overflow: hidden;
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.12);
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.proj-card__mockup--phone img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Desktop mockup for Laureate */
+.proj-card__mockup--desktop {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+  overflow: hidden;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.proj-card__mockup--desktop img {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  display: block;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Small tagline / appointment button text in image col */
+.proj-card__tag-line {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-dark);
+  max-width: 50%;
+}
+
+.proj-card__appt-btn {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #fff;
+  background: #2C6EB5;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+/* Mobile: stack the inner grid vertically */
+@media (max-width: 600px) {
+  .proj-card__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .proj-card__img-col {
+    min-height: 180px;
+  }
+
+  .proj-card__mockup--phone,
+  .proj-card__mockup--desktop {
+    max-width: 100%;
+  }
 }
 
 /* ==========================================================================
@@ -849,8 +959,8 @@ ul {
 }
 
 .step-circle-node {
-  width: 90px;
-  height: 90px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   border: 2px solid var(--text-dark);
   display: flex;
@@ -863,7 +973,7 @@ ul {
 .node-num {
   font-family: var(--font-mono);
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 0.8rem;
   color: var(--text-dark);
 }
 
@@ -875,13 +985,13 @@ ul {
 }
 
 .step-title {
-  font-size: 1.35rem;
+  font-size: 1.1rem;
   font-weight: 800;
   color: var(--text-dark);
 }
 
 .step-desc {
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   line-height: 1.55;
   color: #444444;
 }
@@ -913,7 +1023,7 @@ ul {
 }
 
 .section-heading-light {
-  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--text-light);
@@ -1073,5 +1183,218 @@ ul {
   .footer-bottom-bar {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+
+/* ==========================================================================
+   MOBILE RESPONSIVE — Global Tightening for ≤ 768px
+   ========================================================================== */
+@media (max-width: 768px) {
+
+  /* Header */
+  .header-inner {
+    padding: 1rem 1rem;
+  }
+
+  .brand-logo {
+    font-size: 1rem;
+  }
+
+  /* Hero section */
+  .hero-section {
+    padding: 2.5rem 0 3.5rem;
+    min-height: auto;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-headline-block {
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .headline-row {
+    gap: 0.4rem 0.5rem;
+  }
+
+  .hero-right {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .profile-card-frame {
+    max-width: 260px;
+  }
+
+  .hero-social-dock {
+    flex-direction: column;
+  }
+
+  .dock-icon-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .hero-actions {
+    gap: 0.75rem;
+  }
+
+  .btn-hero-talk,
+  .btn-outline-white {
+    font-size: 0.85rem;
+    padding: 0.65rem 1.4rem;
+  }
+
+  /* Section 1 (What I work with) */
+  .section-work-with {
+    padding: 3rem 0;
+  }
+
+  .section-title-wrap {
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .disciplines-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .tools-pills-wrap {
+    gap: 0.55rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .tool-pill {
+    font-size: 0.75rem;
+    padding: 0.45rem 0.85rem;
+  }
+
+  /* Section 2 (Projects) */
+  .section-projects {
+    padding: 3rem 0 3.5rem;
+  }
+
+  .projects-header-row {
+    margin-bottom: 1.75rem;
+    gap: 0.75rem;
+  }
+
+  .proj-cards-row {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .proj-card__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .proj-card__img-col {
+    min-height: 160px;
+  }
+
+  /* Section 3 (Process) */
+  .section-process {
+    padding: 3rem 0;
+  }
+
+  .process-steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+  }
+
+  .step-circle-node {
+    width: 58px;
+    height: 58px;
+  }
+
+  .node-num {
+    font-size: 0.65rem;
+  }
+
+  /* Section 4 (About / Footer) */
+  .section-about-footer {
+    padding: 3rem 0 2rem;
+  }
+
+  .about-footer-title-row {
+    margin-bottom: 2rem;
+  }
+
+  .about-content-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .about-skills-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-cta-box {
+    padding: 1.4rem;
+  }
+
+  .footer-social-strip {
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: flex-start;
+  }
+
+  .social-sep {
+    display: none;
+  }
+
+  .footer-bottom-bar {
+    font-size: 0.8rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+/* Very small screens ≤ 480px */
+@media (max-width: 480px) {
+  .hero-right {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-social-dock {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .profile-card-frame {
+    max-width: 220px;
+  }
+
+  .exploring-pills {
+    gap: 0.4rem;
+  }
+
+  .pill-focus {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+  }
+
+  .process-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-lets-talk {
+    font-size: 0.82rem;
+    padding: 0.6rem 1.25rem;
+  }
+
+  .proj-section-title {
+    font-size: 1.6rem;
   }
 }
