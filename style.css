@@ -785,11 +785,14 @@ ul {
 }
 
 @keyframes wip-glow {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 1;
     transform: scale(1);
     box-shadow: 0 0 8px #9EF48B;
   }
+
   50% {
     opacity: 0.35;
     transform: scale(0.8);
@@ -799,30 +802,19 @@ ul {
 
 .wip-card__title {
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-size: clamp(2.5rem, 5vw, 4.2rem);
   font-weight: 700;
   letter-spacing: 0.06em;
   color: #FFFFFF;
   text-transform: uppercase;
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
   line-height: 1;
   text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
-}
-
-.wip-card__desc {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: #A0A5B5;
-  line-height: 1.55;
-  max-width: 480px;
-  margin: 0 auto 1.5rem;
 }
 
 .wip-card__actions {
   display: flex;
   justify-content: center;
-  margin-bottom: 0.75rem;
 }
 
 .wip-card__btn {
@@ -1195,23 +1187,19 @@ ul {
   /* In Progress Card Mobile */
   .proj-card--wip {
     margin-top: 1.5rem;
-    padding: 2.5rem 1.25rem 2.25rem;
+    padding: 2.75rem 1.25rem;
     min-height: auto;
     border-radius: 22px;
   }
 
   .wip-card__title {
-    font-size: 2rem;
-  }
-
-  .wip-card__desc {
-    font-size: 0.78rem;
+    font-size: 2.2rem;
     margin-bottom: 1.25rem;
   }
 
   .wip-card__btn {
-    padding: 0.7rem 1.4rem;
-    font-size: 0.78rem;
+    padding: 0.75rem 1.6rem;
+    font-size: 0.8rem;
   }
 }
 
