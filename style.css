@@ -770,9 +770,9 @@ ul {
   height: 2.5px;
   background: repeating-linear-gradient(90deg,
       #000000 0,
-      #000000 10px,
-      transparent 10px,
-      transparent 15px);
+  #000000 10px,
+  transparent 10px,
+  transparent 15px);
   margin-bottom: 1.25rem;
 }
 
