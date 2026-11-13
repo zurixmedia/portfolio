@@ -743,11 +743,13 @@ ul {
 }
 
 .proj-card__banner--lime {
-  background-color: var(--tag-proxi); /* #9EF48B */
+  background-color: var(--tag-proxi);
+  /* #9EF48B */
 }
 
 .proj-card__banner--lavender {
-  background-color: var(--tag-laureate); /* #D7E0FC */
+  background-color: var(--tag-laureate);
+  /* #D7E0FC */
 }
 
 .proj-card__name {
