@@ -21,3 +21,4 @@ print(to_ascii(Image.open('ref_line2.png'), width=110))
 
 print("=== REF LINE 3 ===")
 print(to_ascii(Image.open('ref_line3.png'), width=110))
+

@@ -20,3 +20,4 @@ def analyze_word(img_name, num_letters=4):
 analyze_word('text1.png', 4)
 analyze_word('text2.png', 4)
 analyze_word('text3.png', 4)
+

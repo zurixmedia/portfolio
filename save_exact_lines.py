@@ -17,3 +17,4 @@ cv2.imwrite('exact_line2.png', l2)
 cv2.imwrite('exact_line3.png', l3)
 
 print("Saved exact_line1.png, exact_line2.png, exact_line3.png")
+

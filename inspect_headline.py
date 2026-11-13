@@ -32,3 +32,4 @@ for g in root.iter():
             min_x, max_x = min(xs), max(xs)
             if 350 <= min_y <= 950 and min_x < 1200 and max_y - min_y > 20:
                 print(f"PATH: bounds=({min_x:.1f}, {min_y:.1f}, {max_x:.1f}, {max_y:.1f}), fill={g.attrib.get('fill')}, stroke={g.attrib.get('stroke')}")
+

@@ -23,3 +23,4 @@ show_box('box2.png', 'BOX 2 (Blue Box)')
 
 show_box('text3.png', 'TEXT 3 (Left of Yellow Box)')
 show_box('box3.png', 'BOX 3 (Yellow Box)')
+

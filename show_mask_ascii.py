@@ -19,3 +19,4 @@ show_mask('mask_line2.png', 105)
 
 print("=== MASK LINE 3 ===")
 show_mask('mask_line3.png', 105)
+

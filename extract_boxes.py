@@ -29,3 +29,4 @@ t3 = img.crop((120 - 80, 653 - 300, 441 - 80, 653 - 300 + 157))
 t3.save('text3.png')
 
 print("Saved box1, box2, box3 and text1, text2, text3")
+

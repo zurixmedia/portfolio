@@ -27,3 +27,4 @@ for line_idx, label in [
             xs = nums[0::2]
             ys = nums[1::2]
             print(f"  Subpath {sp_idx+1}: x=({min(xs):.1f}..{max(xs):.1f}), y=({min(ys):.1f}..{max(ys):.1f}), w={max(xs)-min(xs):.1f}")
+

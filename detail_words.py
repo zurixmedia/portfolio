@@ -33,3 +33,4 @@ print("=== LINE 3 TEXT ===")
 print(to_ascii_crop(img, (20, 340, 450, 470), width=65))
 print("=== LINE 3 BOX ===")
 print(to_ascii_crop(img, (430, 340, 1050, 470), width=90))
+

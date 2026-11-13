@@ -13,3 +13,4 @@ def print_clean(img, w=80):
 img = Image.open('ref_hero_headline_hi.png')
 print("--- FULL HEADLINE THRESHOLD ---")
 print_clean(img, w=100)
+

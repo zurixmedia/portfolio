@@ -8,3 +8,4 @@ print('Reference crop size:', ref_img.size)
 
 # Let's save user image alongside reference crop for easy comparison
 user_img.save('user_uploaded_headline.png')
+

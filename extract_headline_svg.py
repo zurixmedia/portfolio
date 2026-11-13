@@ -24,3 +24,4 @@ with open('exact_headline_snippet.svg', 'w', encoding='utf-8') as out:
     out.write(headline_svg)
 
 print("Saved exact_headline_snippet.svg")
+

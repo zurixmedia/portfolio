@@ -20,3 +20,4 @@ for num, fname in [(1, 'exact_line1.png'), (2, 'exact_line2.png'), (3, 'exact_li
     print(f'Wrote mask_line{num}.png')
 
 print("Done mask generation")
+

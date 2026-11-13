@@ -27,3 +27,4 @@ for y in range(scaled.height):
         else:
             line += '.'
     print(line)
+
