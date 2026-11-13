@@ -928,35 +928,49 @@ ul {
 @media (max-width: 768px) {
   .proj-card {
     flex-direction: column;
-    min-height: auto;
+    aspect-ratio: unset;
     border-radius: 22px;
   }
 
+  .proj-card--laureate {
+    aspect-ratio: unset;
+  }
+
+  /* Info takes full width */
   .proj-card__info {
     width: 100%;
-    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    padding: 1.75rem 1.25rem 1.25rem 1.25rem;
   }
 
+  /* Laureate top-right button: pull back into the info flow at top */
   .proj-card__pill-btn--top-right {
-    position: static;
-    margin-bottom: 1.25rem;
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    margin-bottom: 0;
     align-self: flex-start;
+    font-size: 0.7rem;
+    padding: 0.4rem 0.9rem;
   }
 
+  /* Visual becomes a fixed-height strip below the text */
   .proj-card__visual {
     position: relative;
     width: 100%;
-    height: 320px;
-    margin-top: 1rem;
+    height: 220px;
+    overflow: hidden;
+    flex-shrink: 0;
   }
 
   .mockup-proxi-phone {
-    position: relative;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-40%);
+    bottom: -10%;
     right: auto;
-    bottom: auto;
-    width: 90%;
-    max-width: 300px;
-    margin: 0 auto;
+    top: auto;
+    width: 65%;
+    max-width: 240px;
     display: block;
   }
 
